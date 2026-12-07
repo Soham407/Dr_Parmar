@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
    
    <head>
       <title>Dr Parmar | Gallery Of Smiles</title>

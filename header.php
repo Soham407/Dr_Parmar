@@ -32,10 +32,10 @@
         <div class="span6">
           <div class="social-links">
             <ul>
-              <li><a href="https://www.facebook.com/DrParmarFamilyDentist"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
-              <!-- <li><a href="https://twitter.com/drparmars"><i class="fa fa-twitter" aria-hidden="true"></i></a></li> -->
-              <li><a href="https://www.instagram.com/drparmarsdentist/"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
-              <!-- <li><a href="https://www.pinterest.com/drparmars/"><i class="fa fa-pinterest-p" aria-hidden="true"></i></a></li> -->
+              <li><a href="https://www.facebook.com/DrParmarFamilyDentist" aria-label="Dr. Parmar Family Dentist on Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+              <!-- <li><a href="https://twitter.com/drparmars" aria-label="Dr. Parmar on Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a></li> -->
+              <li><a href="https://www.instagram.com/drparmarsdentist/" aria-label="Dr. Parmar on Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+              <!-- <li><a href="https://www.pinterest.com/drparmars/" aria-label="Dr. Parmar on Pinterest"><i class="fa fa-pinterest-p" aria-hidden="true"></i></a></li> -->
               <li><a href="https://www.tiktok.com/t/ZP8DTk3eD"><img src="images/tik-tok.png" alt="TikTok" style="width: 16px; height: 16px; vertical-align: middle;"></a></li>
               
             </ul>

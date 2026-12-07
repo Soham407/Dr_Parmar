@@ -7,7 +7,7 @@
       </div>
         <div class="row" >
             <div class="col-lg-5 foot-map col-md-12 col-sm-12 col-xs-12">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d3360.039234122565!2d-117.08953073482164!3d32.63177863101609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x80d94da2341873e1%3A0x3d97297a4b49e5f!2sDr.%20Parmar%20Family%20Dentist%2C%20549%20H%20St%20suite%20a%2C%20Chula%20Vista%2C%20CA%2091910%2C%20United%20States!3m2!1d32.6317775!2d-117.0873378!5e0!3m2!1sen!2sin!4v1582264748391!5m2!1sen!2sin"></iframe>
+                <iframe title="Map: Dr. Parmar Family Dentist, 549 H Street, Suite A, Chula Vista" src="https://www.google.com/maps/embed?pb=!1m23!1m12!1m3!1d3360.039234122565!2d-117.08953073482164!3d32.63177863101609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m8!3e6!4m0!4m5!1s0x80d94da2341873e1%3A0x3d97297a4b49e5f!2sDr.%20Parmar%20Family%20Dentist%2C%20549%20H%20St%20suite%20a%2C%20Chula%20Vista%2C%20CA%2091910%2C%20United%20States!3m2!1d32.6317775!2d-117.0873378!5e0!3m2!1sen!2sin!4v1582264748391!5m2!1sen!2sin"></iframe>
             </div>
             <div class="col-lg-4 col-md-12 col-sm-12 col-xs-12">
                 <p style="padding-top:20px;color:#999;font-size:14pt;">549 H Street, Suite A, Chula Vista, California, 91910</p>
@@ -16,10 +16,10 @@
                 <p style="padding :10px;color:#999;font-size:18px;border: 2px solid #c8ad56;border-radius:10px;">Complimentary parking located in the rear of the building.</p>
                 
                 <ul style="list-style: none;padding: 28px 0 0 0;display: inline-block;width: 100%;margin: 0;padding: 0 0 10px 0;">
-                  <li><a href="https://www.facebook.com/DrParmarFamilyDentist" style="color: #c8ad56;float: left;width: 40px;height: 40px;text-align: center;line-height: 37px;border-radius: 50%;border: 2px solid #c8ad56;margin: 0 10px 0 0;"><i class="fa fa-facebook-f" aria-hidden="true"></i></a></li>
-                  <li><a href="https://twitter.com/drparmars" style="color: #c8ad56;float: left;width: 40px;height: 40px;text-align: center;line-height: 37px;border-radius: 50%;border: 2px solid #c8ad56;margin: 0 10px 0 0;"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-                  <li><a href="https://www.instagram.com/drparmars/" style="color: #c8ad56;float: left;width: 40px;height: 40px;text-align: center;line-height: 37px;border-radius: 50%;border: 2px solid #c8ad56;margin: 0 10px 0 0;"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
-                  <li><a href="https://www.pinterest.com/drparmars/" style="color: #c8ad56;float: left;width: 40px;height: 40px;text-align: center;line-height: 37px;border-radius: 50%;border: 2px solid #c8ad56;"><i class="fa fa-pinterest-p" aria-hidden="true"></i></a></li>
+                  <li><a href="https://www.facebook.com/DrParmarFamilyDentist" aria-label="Dr. Parmar Family Dentist on Facebook" style="color: #c8ad56;float: left;width: 40px;height: 40px;text-align: center;line-height: 37px;border-radius: 50%;border: 2px solid #c8ad56;margin: 0 10px 0 0;"><i class="fa fa-facebook-f" aria-hidden="true"></i></a></li>
+                  <li><a href="https://twitter.com/drparmars" aria-label="Dr. Parmar on Twitter" style="color: #c8ad56;float: left;width: 40px;height: 40px;text-align: center;line-height: 37px;border-radius: 50%;border: 2px solid #c8ad56;margin: 0 10px 0 0;"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                  <li><a href="https://www.instagram.com/drparmars/" aria-label="Dr. Parmar on Instagram" style="color: #c8ad56;float: left;width: 40px;height: 40px;text-align: center;line-height: 37px;border-radius: 50%;border: 2px solid #c8ad56;margin: 0 10px 0 0;"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                  <li><a href="https://www.pinterest.com/drparmars/" aria-label="Dr. Parmar on Pinterest" style="color: #c8ad56;float: left;width: 40px;height: 40px;text-align: center;line-height: 37px;border-radius: 50%;border: 2px solid #c8ad56;"><i class="fa fa-pinterest-p" aria-hidden="true"></i></a></li>
                 </ul>
                 <a href="policies.php" style="color:#c8ad56 ">Terms and Privacy Policy</a>
             </div>
@@ -61,7 +61,45 @@
             </div>
         </div>
     </div>
+    <footer class="site-footer" role="contentinfo">
+      <div class="ada-disclaimer">
+        <p>
+          <strong>ADA Accessibility Disclaimer:</strong> This website is currently being updated for ADA compliance.
+          If you experience any difficulty accessing content on this site, please contact us at
+          <a href="mailto:drparmarfamilydentist@gmail.com">drparmarfamilydentist@gmail.com</a> or call
+          <a href="tel:+16194266891">(619)&nbsp;426-6891</a> for assistance.
+        </p>
+      </div>
+    </footer>
 </div>
+
+<style>
+  .site-footer {
+    margin-top: 30px;
+    padding: 24px 20px 28px;
+    border-top: 1px solid rgba(200, 173, 86, 0.45);
+    color: #bfbfbf;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .ada-disclaimer { max-width: 820px; margin: 0 auto; }
+  .ada-disclaimer p { margin: 0; }
+  .ada-disclaimer strong { color: #c8ad56; font-weight: 600; }
+  .ada-disclaimer a {
+    color: #c8ad56;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    overflow-wrap: anywhere;
+  }
+  .ada-disclaimer a:hover,
+  .ada-disclaimer a:focus-visible {
+    color: #ffffff;
+    outline: 2px solid #c8ad56;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+</style>
 
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-152517512-1"></script>

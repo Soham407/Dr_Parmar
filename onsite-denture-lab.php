@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
    
    <head>
       <title>Same Day Denture Repair Chula Vista, In House Denture Lab California - Dr. Parmars</title>
@@ -49,7 +49,7 @@
            
            <p  style="font-size:14pt;color:#444">Dr. Parmar or Dr. Shah and our in-office lab technician, Sandra, work closely to provide the best custom results for your prosthesis</p>
            
-            <p  style="font-size:14pt;color:#444">Do you have questions about your dentures? We're here to help and glad to answer any questions you might have. We answer our phones during business hours. Call +16194266891 or <a href="contact-us.php">Click Here</a> to schedule your appointment today.</p>
+            <p  style="font-size:14pt;color:#444">Do you have questions about your dentures? We're here to help and glad to answer any questions you might have. We answer our phones during business hours. Call <a href="tel:+16194266891" style="color:#0056b3;text-decoration:underline">(619) 426-6891</a> or <a href="contact-us.php" style="color:#0056b3;text-decoration:underline">contact us online</a> to schedule your appointment today.</p>
        </div>
 
        <?php include "footer.php"; ?>

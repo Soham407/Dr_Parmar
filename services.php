@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
    
    <head>
       <title>Dental Implant Check up San Diego, Cosmetic Dentistry Chula Vista, Teeth Cleaning - Dr. Parmars</title>
@@ -170,121 +170,104 @@
                 <div class="col-md-3 sidebar" style="padding-top:15px">
                     <div class="my-sticky">
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="true"
-                                aria-controls="dustM" onclick="divclick(1)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="true" onclick="divclick(1); return false;" style="cursor:pointer">
                                 Dental FAQs
                             </a>
                         </p>
                         
 
                         <p class="sideNavP">
-                            <a data-toggle="collapse"  role="button" aria-expanded="false"
-                                aria-controls="bulkH" onclick="divclick(2)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse"  role="button" aria-expanded="false" onclick="divclick(2); return false;" style="cursor:pointer">
                                 Dental Checkups &amp; Teeth Cleaning
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="materialP"   onclick="divclick(3)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false"   onclick="divclick(3); return false;" style="cursor:pointer">
                                 Pediatric Dentistry 
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="materialP"   onclick="divclick(4)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false"   onclick="divclick(4); return false;" style="cursor:pointer">
                                 Sedation Dentistry 
                             </a>
                         </p>
 
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="materialP"   onclick="divclick(5)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false"   onclick="divclick(5); return false;" style="cursor:pointer">
                                 Sealants
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(6)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(6); return false;" style="cursor:pointer">
                                 Mouthguards
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(7)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(7); return false;" style="cursor:pointer">
                                 Oral Cancer Screening
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(8)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(8); return false;" style="cursor:pointer">
                                 Advanced Cosmetic Dentistry
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(9)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(9); return false;" style="cursor:pointer">
                                 Veneers
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(10)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(10); return false;" style="cursor:pointer">
                                 Denture Repair
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(11)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(11); return false;" style="cursor:pointer">
                                 Prosthodontics
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(12)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(12); return false;" style="cursor:pointer">
                                 Periodontal Treatments
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(13)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(13); return false;" style="cursor:pointer">
                                 Endodontic Therapy
                             </a>
                         </p>
 
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(14)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(14); return false;" style="cursor:pointer">
                                 Cracked Teeth Treatment
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(15)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(15); return false;" style="cursor:pointer">
                                 Invisalign
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(16)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(16); return false;" style="cursor:pointer">
                                 Crowns
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(17)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(17); return false;" style="cursor:pointer">
                                 Dental Implants &amp; Teeth in a Day
                             </a>
                         </p>
@@ -2056,5 +2039,13 @@ for (i = 0; i < coll.length; i++) {
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.0.2/TweenMax.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.5/plugins/animation.gsap.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.0.2/jquery.gsap.min.js"></script>
-   </body>
+         <script>
+        // Keyboard support for sidebar toggles (Space activates role="button" links)
+        document.querySelectorAll('.sideNavP a[role="button"]').forEach(function (a) {
+          a.addEventListener('keydown', function (e) {
+            if (e.key === ' ' || e.key === 'Spacebar') { e.preventDefault(); a.click(); }
+          });
+        });
+      </script>
+</body>
 </html>

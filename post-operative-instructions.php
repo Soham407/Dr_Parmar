@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
    
    <head>
       <title>Dr Parmar | Post Operative Instructions</title>
@@ -53,6 +53,7 @@
         .language-filter button.active {
             background: #c8ad56;
             border-color: #c8ad56;
+            color: #1a1a1a;
             box-shadow: 0 4px 8px rgba(0,0,0,0.2);
         }
 
@@ -174,7 +175,7 @@
                     <!-- Disclaimer -->
                     <div class="disclaimer-box">
                         <p><strong>Disclaimer:</strong> The information provided here is for <strong>educational purposes only</strong> and does not replace professional medical advice. Always follow the specific instructions provided by Dr. Parmar. If you experience severe pain, excessive bleeding, or complications, contact our office immediately.</p>
-                        <p style="margin-top: 10px;"><strong style="color: #dc3545;">⚠️ In case of a life-threatening emergency, call 911 immediately.</strong></p>
+                        <p style="margin-top: 10px;"><strong style="color: #a71d2a;">⚠️ In case of a life-threatening emergency, call 911 immediately.</strong></p>
                     </div>
 
                     <!-- Language Filter -->

@@ -119,7 +119,7 @@
 
         .widget-header .powered-by {
             font-size: 14px;
-            color: #70757a;
+            color: #5f6368;
             margin-top: 15px;
             display: flex;
             align-items: center;
@@ -1039,7 +1039,7 @@
                         <div class="item">
                             <div class="pad15" style="text-align:center;">
                                 <div style="position: relative; width: 100%; padding-top: 177.78%; background: #000;">
-                                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                                    <iframe title="Patient testimonial video 1" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
                                         src="https://www.youtube.com/embed/MIfs9eM5HoU" frameborder="0"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                         allowfullscreen></iframe>
@@ -1050,7 +1050,7 @@
                         <div class="item">
                             <div class="pad15" style="text-align:center;">
                                 <div style="position: relative; width: 100%; padding-top: 177.78%; background: #000;">
-                                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                                    <iframe title="Patient testimonial video 2" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
                                         src="https://www.youtube.com/embed/w1uEPeXzNCQ" frameborder="0"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                         allowfullscreen></iframe>
@@ -1061,7 +1061,7 @@
                         <div class="item">
                             <div class="pad15" style="text-align:center;">
                                 <div style="position: relative; width: 100%; padding-top: 177.78%; background: #000;">
-                                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                                    <iframe title="Patient testimonial video 3" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
                                         src="https://www.youtube.com/embed/T9ZPw6bBNXU" frameborder="0"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                         allowfullscreen></iframe>
@@ -1072,7 +1072,7 @@
                         <div class="item">
                             <div class="pad15" style="text-align:center;">
                                 <div style="position: relative; width: 100%; padding-top: 177.78%; background: #000;">
-                                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                                    <iframe title="Patient testimonial video 4" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
                                         src="https://www.youtube.com/embed/cUJPkcjfzI0" frameborder="0"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                         allowfullscreen></iframe>
@@ -1083,7 +1083,7 @@
                         <div class="item">
                             <div class="pad15" style="text-align:center;">
                                 <div style="position: relative; width: 100%; padding-top: 177.78%; background: #000;">
-                                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                                    <iframe title="Patient testimonial video 5" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
                                         src="https://www.youtube.com/embed/OuJbjHn7oaI" frameborder="0"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                         allowfullscreen></iframe>
@@ -1094,7 +1094,7 @@
                         <div class="item">
                             <div class="pad15" style="text-align:center;">
                                 <div style="position: relative; width: 100%; padding-top: 177.78%; background: #000;">
-                                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                                    <iframe title="Patient testimonial video 6" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
                                         src="https://www.youtube.com/embed/p6uqr20Z81w" frameborder="0"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                         allowfullscreen></iframe>
@@ -1105,7 +1105,7 @@
                         <div class="item">
                             <div class="pad15" style="text-align:center;">
                                 <div style="position: relative; width: 100%; padding-top: 177.78%; background: #000;">
-                                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                                    <iframe title="Patient testimonial video 7" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
                                         src="https://www.youtube.com/embed/Ri4ZUHlQU4k" frameborder="0"
                                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                         allowfullscreen></iframe>
@@ -1124,7 +1124,7 @@
                     <div class="col-md-8 col-md-offset-2" style="float:none; margin: 0 auto;">
                         <div
                             style="position: relative; width: 100%; padding-top: 56.25%; background: #000; box-shadow: 0 4px 8px rgba(0,0,0,0.3);">
-                            <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                            <iframe title="Patient testimonial video" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
                                 src="https://www.youtube.com/embed/_KyLJo5nEFI" frameborder="0"
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                                 allowfullscreen></iframe>

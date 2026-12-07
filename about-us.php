@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
    
    <head>
       <title>Dr Parmar | About Us</title>
@@ -142,30 +142,26 @@
                 <div class="col-md-3 sidebar">
                     <div class="my-sticky">
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="true"
-                                aria-controls="dustM" onclick="divclick(1)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="true" onclick="divclick(1); return false;" style="cursor:pointer">
                                 Meet Dr. Avani Parmar
                             </a>
                         </p>
                         
 
                         <p class="sideNavP">
-                            <a data-toggle="collapse"  role="button" aria-expanded="false"
-                                aria-controls="bulkH" onclick="divclick(2)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse"  role="button" aria-expanded="false" onclick="divclick(2); return false;" style="cursor:pointer">
                                 Meet Dr. Nirmal Shah
                             </a>
                         </p>
 
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(5)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(5); return false;" style="cursor:pointer">
                                 Meet Dr. Arshiya Sharafi
                             </a>
                         </p>
                         
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(6)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(6); return false;" style="cursor:pointer">
                                 Meet Dr. Thomas Acierno
                             </a>
                         </p>
@@ -213,8 +209,7 @@
                         </div>
 
                         <p class="sideNavP">
-                            <a data-toggle="collapse" role="button" aria-expanded="false"
-                                aria-controls="flowC" onclick="divclick(4)" style="cursor:pointer">
+                            <a href="#" data-toggle="collapse" role="button" aria-expanded="false" onclick="divclick(4); return false;" style="cursor:pointer">
                                 What Sets Us Apart
                             </a>
                         </p>
@@ -893,5 +888,13 @@ Outside the office, Ellie is all about adventure and joy. She loves spending tim
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.0.2/TweenMax.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.5/plugins/animation.gsap.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/2.0.2/jquery.gsap.min.js"></script>
-   </body>
+         <script>
+        // Keyboard support for sidebar toggles (Space activates role="button" links)
+        document.querySelectorAll('.sideNavP a[role="button"]').forEach(function (a) {
+          a.addEventListener('keydown', function (e) {
+            if (e.key === ' ' || e.key === 'Spacebar') { e.preventDefault(); a.click(); }
+          });
+        });
+      </script>
+</body>
 </html>

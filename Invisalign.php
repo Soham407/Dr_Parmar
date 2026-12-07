@@ -2,7 +2,7 @@
 // Invisalign landing page - Preferred Provider
 ?>
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <title>Invisalign | Preferred Provider in Chula Vista, San Diego, CA</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -58,11 +58,11 @@ object-fit: cover;
 <div class="row">
 <div class="col-md-8" style="margin-bottom:30px;">
 <h2 style="margin-bottom:10px;">Straighten Your Smile with Invisalign</h2>
-<p style="color:#777; font-size:16px;">Dr. Parmar's dental office is a <strong>Preferred Invisalign Provider</strong> in <strong>Chula Vista, San Diego, CA</strong>. We offer comfortable, removable clear aligners designed to fit your lifestyle.</p>
+<p style="color:#666; font-size:16px;">Dr. Parmar's dental office is a <strong>Preferred Invisalign Provider</strong> in <strong>Chula Vista, San Diego, CA</strong>. We offer comfortable, removable clear aligners designed to fit your lifestyle.</p>
 
 <hr>
 
-					<h4 style="color:#c8ad56; margin-top:20px;">Real Patient Results</h4>
+					<h4 style="color:#7d6829; margin-top:20px;">Real Patient Results</h4>
 					<div class="row case-container">
 						<div class="col-xs-6 col-sm-6">
 							<img src="images/Invisalign/Before 4.JPG" alt="Teeth with gap before Invisalign" class="gallery-img">

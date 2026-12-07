@@ -2,7 +2,7 @@
 <?php
 session_start();
 ?>
-<html>
+<html lang="en">
 
 <head>
     <title>Dr Parmar | Contact Us</title>
@@ -225,7 +225,7 @@ session_start();
 
         .widget-header .powered-by {
             font-size: 14px;
-            color: #70757a;
+            color: #5f6368;
             margin-top: 15px;
             display: flex;
             align-items: center;
@@ -677,7 +677,7 @@ session_start();
 
         .widget-header .powered-by {
             font-size: 14px;
-            color: #70757a;
+            color: #5f6368;
             margin-top: 15px;
             display: flex;
             align-items: center;

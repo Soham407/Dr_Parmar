@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <title>Dr Parmar | Testimonials</title>
@@ -122,7 +122,7 @@
 
         .widget-header .powered-by {
             font-size: 14px;
-            color: #70757a;
+            color: #5f6368;
             margin-top: 15px;
             display: flex;
             align-items: center;

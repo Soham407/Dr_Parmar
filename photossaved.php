@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
    
    <head>
       <title>Same Day Denture Repair Chula Vista, In House Denture Lab California - Dr. Parmars</title>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
    
    <head>
       <title>Dr Parmar | Educational Videos</title>
@@ -255,7 +255,7 @@
                     <!-- Disclaimer -->
                     <div class="disclaimer-box">
                         <p><strong>Disclaimer:</strong> The educational videos presented on this page are intended solely for informational and educational purposes. We do not own, produce, or claim any rights to these videos. All content is the property of their respective copyright holders. The information provided should not be considered as professional medical advice, diagnosis, or treatment. Always consult with qualified healthcare professionals regarding any questions you may have about a medical condition or treatment. We do not assume any responsibility or liability for the accuracy, completeness, or usefulness of the information presented in these videos.</p>
-                        <p style="margin-top: 10px;"><strong style="color: #dc3545;">⚠️ In case of medical emergency, call 911 immediately.</strong></p>
+                        <p style="margin-top: 10px;"><strong style="color: #a71d2a;">⚠️ In case of medical emergency, call 911 immediately.</strong></p>
                     </div>
 
                     <!-- PREVENTION Section -->
@@ -267,7 +267,7 @@
                     <div class="video-section">
                         <h4>Brushing Techniques</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/jsGJz9YW91Q" allowfullscreen></iframe>
+                            <iframe title="Brushing Techniques video" src="https://www.youtube.com/embed/jsGJz9YW91Q" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -275,7 +275,7 @@
                     <div class="video-section">
                         <h4>How to Floss</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/cS0zuqlj9eE" allowfullscreen></iframe>
+                            <iframe title="How to Floss video" src="https://www.youtube.com/embed/cS0zuqlj9eE" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -283,10 +283,10 @@
                     <div class="video-section">
                         <h4>Scaling and Root Planing</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/MU0oEm1akY8" allowfullscreen></iframe>
+                            <iframe title="Scaling and Root Planing video" src="https://www.youtube.com/embed/MU0oEm1akY8" allowfullscreen></iframe>
                         </div>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/22KTcqBEXtc" allowfullscreen></iframe>
+                            <iframe title="Scaling and Root Planing (part 2) video" src="https://www.youtube.com/embed/22KTcqBEXtc" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -294,7 +294,7 @@
                     <div class="video-section">
                         <h4>Laser</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/BqWxl9NwDgc" allowfullscreen></iframe>
+                            <iframe title="Laser video" src="https://www.youtube.com/embed/BqWxl9NwDgc" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -302,7 +302,7 @@
                     <div class="video-section">
                         <h4>Oral Spirochete</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/oKRYysODzBM" allowfullscreen></iframe>
+                            <iframe title="Oral Spirochete video" src="https://www.youtube.com/embed/oKRYysODzBM" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -310,7 +310,7 @@
                     <div class="video-section">
                         <h4>Antibiotics After Deep Cleaning</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/B4qC34F3mT4" allowfullscreen></iframe>
+                            <iframe title="Antibiotics After Deep Cleaning video" src="https://www.youtube.com/embed/B4qC34F3mT4" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -342,7 +342,7 @@
                     <div class="video-section">
                         <h4>Crown</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/OqYAB5YEYmo" allowfullscreen></iframe>
+                            <iframe title="Crown video" src="https://www.youtube.com/embed/OqYAB5YEYmo" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -350,7 +350,7 @@
                     <div class="video-section">
                         <h4>Root Canal</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/pQsd5nc6hAA" allowfullscreen></iframe>
+                            <iframe title="Root Canal video" src="https://www.youtube.com/embed/pQsd5nc6hAA" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -371,7 +371,7 @@
                     <div class="video-section">
                         <h4>Extraction and Bone Graft and Implants</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/8eofvci8gRw" allowfullscreen></iframe>
+                            <iframe title="Extraction and Bone Graft and Implants video" src="https://www.youtube.com/embed/8eofvci8gRw" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -379,7 +379,7 @@
                     <div class="video-section">
                         <h4>Effects of Teeth Loss</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/eEFE2PABwrw" allowfullscreen></iframe>
+                            <iframe title="Effects of Teeth Loss video" src="https://www.youtube.com/embed/eEFE2PABwrw" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -387,7 +387,7 @@
                     <div class="video-section">
                         <h4>Partial Denture</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/zETq5LK7E7w" allowfullscreen></iframe>
+                            <iframe title="Partial Denture video" src="https://www.youtube.com/embed/zETq5LK7E7w" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -395,7 +395,7 @@
                     <div class="video-section">
                         <h4>Immediate Denture</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/36zcQQ76puc" allowfullscreen></iframe>
+                            <iframe title="Immediate Denture video" src="https://www.youtube.com/embed/36zcQQ76puc" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -411,7 +411,7 @@
                     <div class="video-section">
                         <h4>All on X Fixed</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/P3NXmheeG6A" allowfullscreen></iframe>
+                            <iframe title="All on X Fixed video" src="https://www.youtube.com/embed/P3NXmheeG6A" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -419,7 +419,7 @@
                     <div class="video-section">
                         <h4>Invisalign</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/oT06O1Qej7E" allowfullscreen></iframe>
+                            <iframe title="Invisalign video" src="https://www.youtube.com/embed/oT06O1Qej7E" allowfullscreen></iframe>
                         </div>
                     </div>
 
@@ -427,7 +427,7 @@
                     <div class="video-section">
                         <h4>Invisalign Virtual Care</h4>
                         <div class="video-container">
-                            <iframe src="https://www.youtube.com/embed/GoBWBKHKshs" allowfullscreen></iframe>
+                            <iframe title="Invisalign Virtual Care video" src="https://www.youtube.com/embed/GoBWBKHKshs" allowfullscreen></iframe>
                         </div>
                     </div>
 
