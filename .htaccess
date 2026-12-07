@@ -78,3 +78,7 @@ ExpiresDefault "access 2 days"
   BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
   Header append Vary User-Agent
 </IfModule>
+# Keep server backups and the deploy state file out of public reach
+<FilesMatch "(\.zip|\.ftp-deploy-sync-state\.json)$">
+    Require all denied
+</FilesMatch>
