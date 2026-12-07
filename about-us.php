@@ -133,7 +133,7 @@
       <div class="about-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class="about-heading">About Us</p>
+                   <h1 class="about-heading">About Us</h1>
                </div>
             </div>
        </div>

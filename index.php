@@ -112,7 +112,7 @@
 
         .widget-header .stars {
             font-size: 20px;
-            color: #fbbc04;
+            color: #9a6700;
             vertical-align: middle;
             display: inline-block;
         }
@@ -277,7 +277,7 @@
         }
 
         .review-stars {
-            color: #fbbc04;
+            color: #9a6700;
             font-size: 16px;
             margin-bottom: 8px;
         }
@@ -463,7 +463,7 @@
         }
 
         #reviewModalBody .review-stars {
-            color: #fbbc04;
+            color: #9a6700;
             font-size: 16px;
             margin-bottom: 8px;
         }
@@ -601,7 +601,7 @@
             <div style="padding-top:12%;">
                 <div class="row" style="padding-left:20px;">
                     <div class="col-md-6">
-                        <h1 style="color:#fff; font-weight:800; text-shadow: 1px 1px 3px rgba(0,0,0,0.5);">Gentle.
+                        <h1 style="color:#1a1a1a; font-weight:800;">Gentle.
                             Caring. Experienced. Your Smile, Our Priority
                         </h1>
                     </div>
@@ -635,10 +635,8 @@
                     </div>
 
                     <div class="col-lg-6 col-xs-6" style="text-align:center">
-                        <img src="images/heroimg.svg" alt="Hero image"
-                            style="max-width:50%;height:auto; margin-bottom:20px; cursor:pointer;" loading="lazy"
-                            onclick="window.location.href='tel:+16194266891'" role="button"
-                            aria-label="Call +16194266891">
+                        <a href="tel:+16194266891" aria-label="Call (619) 426-6891"><img src="images/heroimg.svg" alt=""
+                            style="max-width:50%;height:auto; margin-bottom:20px;" loading="lazy"></a>
                         <h4 style="color:#000;margin-bottom:10px; font-weight:800; t">Best Rated Dentist in Chula Vista,
                             San Diego.</h4>
 
@@ -748,25 +746,25 @@
                 <div class="row">
                     <div class="col-md-4" style="text-align:center;padding-left:0;padding-right:0">
                         <img src="images/home/tooth.png" alt="tooth" style="padding:5px;">
-                        <h4 style="color:#fff;margin-top:20px;">Where Art meets Dentistry</h4>
+                        <h4 style="color:#1a1a1a;margin-top:20px;">Where Art meets Dentistry</h4>
                         <hr style="width:30%;border:3px solid #000">
                     </div>
 
                     <div class="col-md-4" style="text-align:center;padding-left:0;padding-right:0">
                         <img src="images/home/smiling.png" alt="smiling" style="padding:8px;">
-                        <h4 style="color:#fff;margin-top:20px;">Where Passion and Smiles Work Together</h4>
+                        <h4 style="color:#1a1a1a;margin-top:20px;">Where Passion and Smiles Work Together</h4>
                         <hr style="width:30%;border:3px solid #000">
                     </div>
 
                     <div class="col-md-4" style="text-align:center;padding-left:0;padding-right:0">
                         <img src="images/home/helping.png" alt="helping">
-                        <h4 style="color:#fff;margin-top:20px;">We treat you like family</h4>
+                        <h4 style="color:#1a1a1a;margin-top:20px;">We treat you like family</h4>
                         <hr style="width:30%;border:3px solid #000">
                     </div>
                 </div>
 
                 <div class="row">
-                    <p style="color:#fff;margin-top:20px;font-size:14pt;line-height:30px;">
+                    <p style="color:#1a1a1a;margin-top:20px;font-size:14pt;line-height:30px;">
                         As a family-friendly, patient-focused dental office, we put you at the forefront of all we do.
                         Dr. Avani R. Parmar and Dr. Nirmal M. Shah and the entire team never lose sight of the fact that
                         we are here to serve you, offering professional, gentle care that will help you achieve and
@@ -775,7 +773,7 @@
                 </div>
 
                 <div class="col-md-12" style="text-align:center">
-                    <a href="about-us.php#setusapart" class="btn btn-primary services-read-more">Read More</a>
+                    <a href="about-us.php#setusapart" class="btn btn-primary services-read-more" aria-label="Read more about what sets us apart">Read More</a>
                 </div>
             </div>
         </div>
@@ -881,8 +879,8 @@
                             </div>
                         </div>
                     </div>
-                    <button class="leftLst"> <img src="images/home/left-nav.png" alt="left-nav"> </button>
-                    <button class="rightLst"> <img src="images/home/right-nav.png" alt="right-nav"> </button>
+                    <button class="leftLst"> <img src="images/home/left-nav.png" alt="Previous"> </button>
+                    <button class="rightLst"> <img src="images/home/right-nav.png" alt="Next"> </button>
                 </div>
             </div>
 
@@ -1114,8 +1112,8 @@
                         </div>
 
                     </div>
-                    <button class="leftLst"> <img src="images/home/left-nav.png" alt="left-nav"> </button>
-                    <button class="rightLst"> <img src="images/home/right-nav.png" alt="right-nav"> </button>
+                    <button class="leftLst"> <img src="images/home/left-nav.png" alt="Previous"> </button>
+                    <button class="rightLst"> <img src="images/home/right-nav.png" alt="Next"> </button>
                 </div>
             </div>
 
@@ -1171,7 +1169,7 @@
             </div>
 
             <div class="col-md-12" style="text-align:center">
-                <a href="for-new-patients.php" class="btn btn-primary services-read-more">Read More</a>
+                <a href="for-new-patients.php" class="btn btn-primary services-read-more" aria-label="Read more about your first appointment">Read More</a>
             </div>
         </div>
     </div>

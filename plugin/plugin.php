@@ -61,16 +61,18 @@ include "config.php";
     
 </style>
 
+<style>#smilesnapmodal .close { opacity: 1; color: #ffffff; text-shadow: none; }
+#smilesnapmodal .modalbutton { background-color: #0062cc; border-color: #0062cc; }</style>
 <!-- The Modal -->
-    <div class="modal" id="smilesnapmodal">
+    <div class="modal" id="smilesnapmodal" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="smilesnap-title">
       <div class="modal-dialog">
         <div class="modal-content">
 
           <!-- Modal Header -->
-          <div class="modal-header" style="background-color : red;" id="header-div">
-            <img src="plugin/images/left-arrow.png" alt="Back" onclick="backDiv()" width = "20px" height = "20px" style = "margin-right : 10px;margin-top : 7px;cursor : pointer;display : none" id="backbutton"/>
-            <h4 class="modal-title">Start Virtual Appointment</h4>
-            <button type="button" class="close" data-dismiss="modal" id="close">&times;</button>
+          <div class="modal-header" style="background-color : #b00000; color : #ffffff;" id="header-div">
+            <button type="button" onclick="backDiv()" id="backbutton" aria-label="Back" style="margin-right : 10px;margin-top : 7px;cursor : pointer;display : none;background : none;border : 0;padding : 0;line-height : 0"><img src="plugin/images/left-arrow.png" alt="" width="20" height="20"></button>
+            <h4 class="modal-title" id="smilesnap-title">Start Virtual Appointment</h4>
+            <button type="button" class="close" data-dismiss="modal" id="close" aria-label="Close">&times;</button>
           </div>
 
           <div class="modal-body">
@@ -122,8 +124,8 @@ include "config.php";
 <!--                             </div>-->
                         </div>
                         <br>
-                        <p>Select treatment you are looking for<span style="color : red">*</span></p>
-                        <div class="card">
+                        <p id="grp-1">Select treatment you are looking for<span style="color : #c00000">*</span></p>
+                        <div class="card" role="group" aria-labelledby="grp-1">
                          <div class="col-md-12">
                                 <div class="col-md-12 col-xs-12 row">
                                      <input type="checkbox" id="invisalign" name="methodtype[]" value="Cosmetic Dentistry (Veneers, Whitening)" style="margin-top : 5px">
@@ -153,7 +155,7 @@ include "config.php";
                       <div class="card">
                          <div class="col-md-12 row">
                              <div class="col-md-2 col-3">
-                                  <img src="" alt="Avatar" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
+                                  <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
                                     <h6>Patient Information</h6>
@@ -163,20 +165,20 @@ include "config.php";
                          </div>
                         </div>
                         <br>
-                        <p>Where should we email your treatment plan?<span style="color : red">*</span></p>
-                        <input type="email" required name="email" class="form-control"/>
+                        <p id="q-email">Where should we email your treatment plan?<span style="color : #c00000">*</span></p>
+                        <input type="email" required name="email" aria-labelledby="q-email" autocomplete="email" class="form-control"/>
                         <br>
-                        <p>What is the best phone number to reach you?<span style="color : red">*</span></p>
-                        <input type="number" required name="mobile" class="form-control"/>
+                        <p id="q-mobile">What is the best phone number to reach you?<span style="color : #c00000">*</span></p>
+                        <input type="number" required name="mobile" aria-labelledby="q-mobile" autocomplete="tel" class="form-control"/>
                         <br>
-                        <p>What's the patient's name?<span style="color : red">*</span></p>
-                        <input type="text" required name="name" class="form-control"/>
+                        <p id="q-name">What's the patient's name?<span style="color : #c00000">*</span></p>
+                        <input type="text" required name="name" aria-labelledby="q-name" autocomplete="name" class="form-control"/>
                         <br>
-                        <p>What's the patient's birth year?<span style="color : red">*</span></p>
-                        <input type="number" required name="birthyear" class="form-control"/>
+                        <p id="q-birthyear">What's the patient's birth year?<span style="color : #c00000">*</span></p>
+                        <input type="number" required name="birthyear" aria-labelledby="q-birthyear" autocomplete="bday-year" class="form-control"/>
                         <br>
-                        <p>What's the patient's postal code?<span style="color : red">*</span></p>
-                        <input type="number" required name="postalcode" class="form-control"/>
+                        <p id="q-postalcode">What's the patient's postal code?<span style="color : #c00000">*</span></p>
+                        <input type="number" required name="postalcode" aria-labelledby="q-postalcode" autocomplete="postal-code" class="form-control"/>
                         <br>
                         <div class="col-md-12">
                             <button type="button" class="btn btn-primary modalbutton" style="width : 100%" onclick="showDiv('page3')">Continue <i class="arrow right"></i></button>
@@ -189,7 +191,7 @@ include "config.php";
                       <div class="card">
                          <div class="col-md-12 row">
                              <div class="col-md-2 col-3">
-                                  <img src="" alt="Avatar" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
+                                  <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
                                     <h6>Based on your response</h6>
@@ -199,12 +201,12 @@ include "config.php";
                          </div>
                         </div>
                         <br>
-                        <p>What is your primary goal?<span style="color : red">*</span></p>
-                        <textarea name="primarygoal" class="form-control" required></textarea>
-                        <span style="color: red"><i>* Describe what you want to accomplish</i></span>
+                        <p id="q-primarygoal">What is your primary goal?<span style="color : #c00000">*</span></p>
+                        <textarea name="primarygoal" aria-labelledby="q-primarygoal" class="form-control" required></textarea>
+                        <span style="color: #c00000"><i>* Describe what you want to accomplish</i></span>
                         <br>
-                        <p>What are your top priorities?<span style="color : red">*</span></p>
-                        <div class="card">
+                        <p id="grp-2">What are your top priorities?<span style="color : #c00000">*</span></p>
+                        <div class="card" role="group" aria-labelledby="grp-2">
                          <div class="col-md-12">
                                 <div class="col-md-12 col-xs-12 row">
                                      <input type="checkbox" id="qualityofcare" name="priorites[]" value="Quality of Care" style="margin-top : 5px">
@@ -224,11 +226,11 @@ include "config.php";
                                 </div>
                          </div>
                         </div>
-                        <span style="color: red"><i>* Select all that apply</i></span>
+                        <span style="color: #c00000"><i>* Select all that apply</i></span>
 <!--
                         <br>
-                        <p>How soon would you like to start?<span style="color : red">*</span></p>
-                        <div class="card">
+                        <p id="grp-3">How soon would you like to start?<span style="color : #c00000">*</span></p>
+                        <div class="card" role="group" aria-labelledby="grp-3">
                          <div class="col-md-12">
                                 <div class="col-md-12 col-xs-12 row">
                                      <input type="radio" id="asap" name="liketostart" value="ASAP" style="margin-top : 5px">
@@ -247,11 +249,11 @@ include "config.php";
                         </div>
 -->
                         <br>
-                        <p>What date will be suitable for patient?<span style="color : red">*</span></p>
-                        <input type="date" required name="date" class="form-control" id="date"/>
+                        <p id="q-date">What date will be suitable for patient?<span style="color : #c00000">*</span></p>
+                        <input type="date" required name="date" aria-labelledby="q-date" class="form-control" id="date"/>
                         <br>
-                        <p>What time will be suitable for patient?<span style="color : red">*</span></p>
-                            <select name="time" class="form-control" required id="time">
+                        <p id="q-time">What time will be suitable for patient?<span style="color : #c00000">*</span></p>
+                            <select name="time" aria-labelledby="q-time" class="form-control" required id="time">
                                 
                             </select>
                         <br>
@@ -265,7 +267,7 @@ include "config.php";
                        <div class="card">
                          <div class="col-md-12 row">
                              <div class="col-md-2 col-3">
-                                  <img src="" alt="Avatar" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
+                                  <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
                                     <h6>FIRST WASH YOUR HANDS</h6>
@@ -275,10 +277,10 @@ include "config.php";
                          </div>
                         </div>
                         <br>
-<!--                        <span style="color: red;font-size : 8pt"><i>It's look like you're on Computer...</i></span>-->
+<!--                        <span style="color: #c00000;font-size : 8pt"><i>It's look like you're on Computer...</i></span>-->
                         <p>It's much easier to take the pictures of your teeth using a Cell Phone. Enter your mobile number below and we'll send a link to your phone to continue. You won't loose your place!</p>
-                       <span style="color: red;font-size : 8pt"><i>If you are from USA enter your mobile number below. And if you are outside of USA enter your email.</i></span>
-                        <input type="text" name="smsmobile" id="smsmobile" class="form-control"/>
+                       <span style="color: #c00000;font-size : 8pt"><i>If you are from USA enter your mobile number below. And if you are outside of USA enter your email.</i></span>
+                        <input type="text" name="smsmobile" id="smsmobile" class="form-control" aria-label="Mobile number (or email if outside the USA)" autocomplete="tel"/>
                         <br>
                         <div class="col-md-12">
                             <button type="button" class="btn btn-primary modalbutton" style="width : 100%" onclick="submitFormSMS()" >Send link to mobile</button>
@@ -291,7 +293,7 @@ include "config.php";
                         <div class="card">
                          <div class="col-md-12 row">
                              <div class="col-md-2 col-3">
-                                  <img src="" alt="Avatar" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
+                                  <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
                                     <h6>Based on your response</h6>
@@ -315,19 +317,19 @@ include "config.php";
                                 <div class="col-md-1 col-xs-1 col-1" style="padding : 0;margin : 0">
                                 </div>
                                  <div class="col-md-2 col-xs-2 col-2" style="padding : 2px;margin : 0">
-                                    <img src="plugin/images/example-1.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-1.jpg" alt="Example photo: teeth straight on" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-2 col-xs-2 col-2" style="padding : 2px;margin : 0">
-                                    <img src="plugin/images/example-2.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-2.jpg" alt="Example photo: left side of teeth" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-2 col-xs-2 col-2" style="padding : 2px;margin : 0">
-                                    <img src="plugin/images/example-3.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-3.jpg" alt="Example photo: right side of teeth" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-2 col-xs-2 col-2" style="padding : 2px;margin : 0">
-                                    <img src="plugin/images/example-4.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-4.jpg" alt="Example photo: top teeth, looking up" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-2 col-xs-2 col-2" style="padding : 2px;margin : 0">
-                                    <img src="plugin/images/example-5.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-5.jpg" alt="Example photo: bottom teeth, looking down" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-1 col-xs-1 col-1" style="padding : 0;margin : 0">
                                 </div>
@@ -360,11 +362,11 @@ include "config.php";
                             <p>First take a selfie of your teeth straight on as shown.</p>
                            <div class="col-md-12 col-xs-12 row">
                                <div class="col-md-6 col-xs-6 col-6">
-                                    <img src="plugin/images/example-1.jpg" alt="TeleDentcare" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-1.jpg" alt="Example photo: teeth straight on" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-6 col-xs-6 col-6">
-                                    <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="TeleDentcare" id="image1" />
-                                    <input type="file" name="image1file" id="image1file" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
+                                    <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="Your photo 1 preview" id="image1" />
+                                    <input type="file" name="image1file" id="image1file" aria-label="Upload photo 1: teeth straight on" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
                                 </div>
                            </div>
                            
@@ -373,11 +375,11 @@ include "config.php";
                             <p>Now take a selfie of the <u>left</u> side of your teeth, using your finger to stretch your cheek.</p>
                            <div class="col-md-12 col-xs-12 row">
                                <div class="col-md-6 col-xs-6 col-6">
-                                    <img src="plugin/images/example-2.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-2.jpg" alt="Example photo: left side of teeth" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-6 col-xs-6 col-6">
-                                     <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="TeleDentcare" id="image2" />
-                                    <input type="file" name="image2file" id="image2file" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
+                                     <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="Your photo 2 preview" id="image2" />
+                                    <input type="file" name="image2file" id="image2file" aria-label="Upload photo 2: left side of teeth" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
                                 </div>
                            </div>
                            
@@ -386,11 +388,11 @@ include "config.php";
                             <p>Now take a selfie of the <u>right</u> side of your teeth, using your finger to stretch your cheek.</p>
                            <div class="col-md-12 col-xs-12 row">
                                <div class="col-md-6 col-xs-6 col-6">
-                                    <img src="plugin/images/example-3.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-3.jpg" alt="Example photo: right side of teeth" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-6 col-xs-6 col-6">
-                                     <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="TeleDentcare" id="image3" />
-                                    <input type="file" name="image3file" id="image3file" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
+                                     <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="Your photo 3 preview" id="image3" />
+                                    <input type="file" name="image3file" id="image3file" aria-label="Upload photo 3: right side of teeth" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
                                 </div>
                            </div>
                            
@@ -398,11 +400,11 @@ include "config.php";
                             <p>Take a selfie of <u>top</u> of your teeth, as you were looking <u>up</u>.</p>
                            <div class="col-md-12 col-xs-12 row">
                                <div class="col-md-6 col-xs-6 col-6">
-                                    <img src="plugin/images/example-4.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-4.jpg" alt="Example photo: top teeth, looking up" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-6 col-xs-6 col-6">
-                                     <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="TeleDentcare" id="image4" />
-                                    <input type="file" name="image4file" id="image4file" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
+                                     <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="Your photo 4 preview" id="image4" />
+                                    <input type="file" name="image4file" id="image4file" aria-label="Upload photo 4: top teeth, looking up" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
                                 </div>
                            </div>
                            
@@ -410,11 +412,11 @@ include "config.php";
                             <p>Take a selfie of <u>bottom</u> of your teeth, as you were looking <u>down</u>.</p>
                            <div class="col-md-12 col-xs-12 row">
                                <div class="col-md-6 col-xs-6 col-6">
-                                    <img src="plugin/images/example-5.jpg" alt="Avatar" style="width:100%;margin-top : 10px;">       
+                                    <img src="plugin/images/example-5.jpg" alt="Example photo: bottom teeth, looking down" style="width:100%;margin-top : 10px;">       
                                 </div>
                                 <div class="col-md-6 col-xs-6 col-6">
-                                     <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="TeleDentcare" id="image5" />
-                                    <input type="file" name="image5file" id="image5file" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
+                                     <img src="plugin/images/tooth-01.jpg" class="sampleimage" alt="Your photo 5 preview" id="image5" />
+                                    <input type="file" name="image5file" id="image5file" aria-label="Upload photo 5: bottom teeth, looking down" value="Upload Picture" accept="image/*" data-type='image' style="width:100%">
                                 </div>
                            </div>
                            <br>
@@ -429,7 +431,7 @@ include "config.php";
                        <div class="card">
                          <div class="col-md-12 row">
                              <div class="col-md-2">
-                                  <img src="" alt="Avatar" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
+                                  <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10">
                                     <h6>You're Done</h6>

@@ -17,8 +17,30 @@
 .navbar-collapse {
     justify-content: center;
 }
+/* Accessibility: visible keyboard focus everywhere, and a skip link */
+html body :focus-visible {
+    outline: 2px solid #1a1a1a !important;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px #c8ad56 !important;
+}
+.skip-link {
+    position: absolute;
+    left: 8px;
+    top: -60px;
+    z-index: 10000;
+    padding: 10px 16px;
+    background: #c8ad56;
+    color: #1a1a1a !important;
+    font-weight: 600;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.skip-link:focus { top: 8px; }
+h1.about-heading { line-height: 1.5; margin-bottom: 1rem; }
+html body #main-content:focus, html body #main-content:focus-visible { outline: none !important; box-shadow: none !important; }
 </style>
-<div class = "header-background">
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class = "header-background" role="banner">
   <div class="row top-bar">
     <div class="container">
       <div class="top-header">
@@ -51,7 +73,7 @@
       <div class="span12">
         <div class="head">
           <div class="top-head">
-            <a href="index.php"><img src="images/logo.png" class="logo" alt="logo" style="display: block;"></a>
+            <a href="index.php"><img src="images/logo.png" class="logo" alt="Dr. Parmar Family Dentist, home" style="display: block;"></a>
           </div>
           <nav class="navbar navbar-expand-lg navbar-light ">
             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" style="margin-left:85%">
@@ -100,6 +122,7 @@
     </div>
   </div>
 </div>
+<main id="main-content" tabindex="-1">
               
           
 <!--

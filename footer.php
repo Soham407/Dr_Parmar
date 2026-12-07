@@ -1,4 +1,5 @@
-<div class = "header-background">
+</main>
+<div class = "header-background" role="contentinfo">
     <div class="container">
       <div class="row" style="margin-top:20px;margin-bottom:20px;">
         <div class="col-md-4"></div>
@@ -61,7 +62,7 @@
             </div>
         </div>
     </div>
-    <footer class="site-footer" role="contentinfo">
+    <div class="site-footer">
       <div class="ada-disclaimer">
         <p>
           <strong>ADA Accessibility Disclaimer:</strong> This website is currently being updated for ADA compliance.
@@ -70,7 +71,7 @@
           <a href="tel:+16194266891">(619)&nbsp;426-6891</a> for assistance.
         </p>
       </div>
-    </footer>
+    </div>
 </div>
 
 <style>
@@ -100,6 +101,21 @@
     border-radius: 2px;
   }
 </style>
+
+<script>
+  // The Zocdoc booking widget injects decorative images (provider photo, calendar icon) without alt text; mark them decorative.
+  (function () {
+    function fix() {
+      document.querySelectorAll('img[class^="zd-"]:not([alt])').forEach(function (i) { i.setAttribute('alt', ''); });
+    }
+    fix();
+    if (window.MutationObserver) {
+      var mo = new MutationObserver(fix);
+      mo.observe(document.documentElement, { childList: true, subtree: true });
+      setTimeout(function () { mo.disconnect(); fix(); }, 30000);
+    }
+  })();
+</script>
 
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-152517512-1"></script>

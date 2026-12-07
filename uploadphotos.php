@@ -2,7 +2,7 @@
 <html lang="en">
    
    <head>
-      <title>Same Day Denture Repair Chula Vista, In House Denture Lab California - Dr. Parmars</title>
+      <title>Upload Your Photos - Dr. Parmars</title>
       <meta name="Description" content="Same day denture repair in-house lab in Chula Vista. At Dr. Parmars, we have in-house denture lab where we provide same day denture repair treatments. For appointment call us: +16194266891" />
       <meta name = "viewport" content = "width = device-width, initial-scale = 1.0">
        
@@ -39,7 +39,7 @@
       <div class="denturelab-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class="about-heading">On-Site Denture Lab</p>
+                   <h1 class="about-heading">Upload Your Photos</h1>
                </div>
             </div>
        </div>

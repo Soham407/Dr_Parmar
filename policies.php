@@ -111,7 +111,7 @@ session_start();
         <div class="content">
             <h3><b>Nirmal M. Shah DDS, MPH<br>
             Avani R. Parmar DMD, AEGD Family Dentistry</b></h3>
-            <h3><b>NOTICE OF PRIVACY PRACTICES</b></h3>
+            <h1 style="font-size:1.75rem;font-weight:500;line-height:1.2"><b>NOTICE OF PRIVACY PRACTICES</b></h1>
             <br>
             <hr>
             <h5><b>THIS NOTICE DESCRIBES HOW HEALTH INFORMATION ABOUT YOU<br>

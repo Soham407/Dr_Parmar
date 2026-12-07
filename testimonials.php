@@ -115,7 +115,7 @@
 
         .widget-header .stars {
             font-size: 20px;
-            color: #fbbc04;
+            color: #9a6700;
             vertical-align: middle;
             display: inline-block;
         }
@@ -279,7 +279,7 @@
         }
 
         .review-stars {
-            color: #fbbc04;
+            color: #9a6700;
             font-size: 16px;
             margin-bottom: 8px;
         }
@@ -465,7 +465,7 @@
         }
 
         #reviewModalBody .review-stars {
-            color: #fbbc04;
+            color: #9a6700;
             font-size: 16px;
             margin-bottom: 8px;
         }
@@ -560,7 +560,7 @@
     <div class="fornewpatient-banner">
         <div class="container">
             <div style="padding-top:15%;text-align:center">
-                <p class="about-heading">Testimonials</p>
+                <h1 class="about-heading">Testimonials</h1>
             </div>
         </div>
     </div>

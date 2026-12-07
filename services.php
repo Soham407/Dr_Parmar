@@ -161,7 +161,7 @@
       <div class="services-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class="about-heading">Services</p>
+                   <h1 class="about-heading">Services</h1>
                </div>
             </div>
        </div>

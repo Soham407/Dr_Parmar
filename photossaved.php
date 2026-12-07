@@ -37,7 +37,7 @@
       <div class="denturelab-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class="about-heading">On-Site Denture Lab</p>
+                   <h1 class="about-heading">On-Site Denture Lab</h1>
                </div>
             </div>
        </div>

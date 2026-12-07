@@ -15,7 +15,7 @@
 <style>
 /* Use the global about-banner background image; only control height/alignment here */
 .about-banner.invisalign-banner { height:300px; display:flex; align-items:center; }
-.about-banner.invisalign-banner .about-heading { color:#fff; }
+.about-banner.invisalign-banner .about-heading { color:#1a1a1a; }
 
 .video-responsive { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,.12); margin-bottom: 25px; }
 .video-responsive iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
@@ -48,7 +48,7 @@ object-fit: cover;
 <div class="about-banner invisalign-banner">
 <div class="container">
 <div style="width:100%; text-align:center">
-<p class="about-heading">Invisalign</p>
+<h1 class="about-heading">Invisalign</h1>
 <span class="badge-preferred" style="margin-top:10px; display:inline-block;">Preferred Invisalign Provider &middot; Chula Vista</span>
 </div>
 </div>

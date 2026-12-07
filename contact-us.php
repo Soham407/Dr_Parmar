@@ -218,7 +218,7 @@ session_start();
 
         .widget-header .stars {
             font-size: 20px;
-            color: #fbbc04;
+            color: #9a6700;
             vertical-align: middle;
             display: inline-block;
         }
@@ -382,7 +382,7 @@ session_start();
         }
 
         .review-stars {
-            color: #fbbc04;
+            color: #9a6700;
             font-size: 16px;
             margin-bottom: 8px;
         }
@@ -568,7 +568,7 @@ session_start();
         }
 
         #reviewModalBody .review-stars {
-            color: #fbbc04;
+            color: #9a6700;
             font-size: 16px;
             margin-bottom: 8px;
         }
@@ -669,7 +669,7 @@ session_start();
 
         .widget-header .stars {
             font-size: 20px;
-            color: #fbbc04;
+            color: #9a6700;
             vertical-align: middle;
             display: inline-block;
             /* Keeps it next to rating */
@@ -847,7 +847,7 @@ session_start();
         }
 
         .review-stars {
-            color: #fbbc04;
+            color: #9a6700;
             font-size: 16px;
             margin-bottom: 8px;
         }
@@ -979,7 +979,7 @@ session_start();
         }
 
         #reviewModalBody .review-stars {
-            color: #fbbc04;
+            color: #9a6700;
             font-size: 16px;
             margin-bottom: 8px;
         }
@@ -1058,7 +1058,7 @@ session_start();
     <div class="contact-banner">
         <div class="container">
             <div style="padding-top:15%;text-align:center">
-                <p class="about-heading">Get in touch</p>
+                <h1 class="about-heading">Get in touch</h1>
             </div>
         </div>
     </div>
@@ -1083,9 +1083,7 @@ session_start();
                                     style='border: 0' /></a></div>
                         <script>(function (d) { var script = d.createElement('script'); script.type = 'text/javascript'; script.async = true; script.src = 'https://offsiteschedule.zocdoc.com/plugin/embed'; var s = d.getElementsByTagName('script')[0]; s.parentNode.insertBefore(script, s); })(document);</script>
 
-                        <img src="images/heroimg.svg" alt="Hero image" class="call-to-action-img" loading="lazy"
-                            onclick="window.location.href='tel:+16194266891'" role="button"
-                            aria-label="Call +16194266891">
+                        <a href="tel:+16194266891" aria-label="Call (619) 426-6891"><img src="images/heroimg.svg" alt="" class="call-to-action-img" loading="lazy"></a>
                     </div>
                 </div>
                 <div class="office-hours">

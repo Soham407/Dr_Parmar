@@ -36,7 +36,7 @@
       <div class="fornewpatient-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class="about-heading">For New Patients</p>
+                   <h1 class="about-heading">For New Patients</h1>
                </div>
             </div>
        </div>

@@ -48,7 +48,7 @@
       <div class="about-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class="about-heading">Thank you</p>
+                   <h1 class="about-heading">Thank you</h1>
                </div>
             </div>
        </div>

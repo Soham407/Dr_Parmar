@@ -163,7 +163,7 @@
       <div class="about-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class="about-heading">Post Operative Instructions</p>
+                   <h1 class="about-heading">Post Operative Instructions</h1>
                </div>
             </div>
        </div>

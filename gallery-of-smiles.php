@@ -105,7 +105,7 @@
       <div class="gallery-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class = "about-heading">Signature Smiles Created by Dr Parmar</p>
+                   <h1 class="about-heading">Signature Smiles Created by Dr Parmar</h1>
                </div>
             </div>
        </div>

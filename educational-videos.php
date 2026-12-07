@@ -243,7 +243,7 @@
       <div class="about-banner">
            <div class="container">
                <div style="padding-top:15%;text-align:center">
-                   <p class="about-heading">Educational Videos</p>
+                   <h1 class="about-heading">Educational Videos</h1>
                </div>
             </div>
        </div>
