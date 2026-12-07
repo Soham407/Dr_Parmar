@@ -86,8 +86,8 @@ if(isset($_GET['appointment'])){
           <div class="modal-body">
                <form method="post" enctype="multipart/form-data" id="frmSanpSmile" name="frmSanpSmile">
                   <input type="hidden" name="appointment" id="appointment" value="<?php echo $appointent; ?>">
-                  <input type="hidden" name="successurl" id="successurl" value="http://drparmars.com/photossaved.php">
-                  <input type="hidden" name="failureurl" id="failureurl" value="http://drparmars.com/appointmentnotsaved.php">
+                  <input type="hidden" name="successurl" id="successurl" value="https://drparmars.com/photossaved.php">
+                  <input type="hidden" name="failureurl" id="failureurl" value="https://drparmars.com/appointmentnotsaved.php">
                 
                    <div id="page5">
                         <div class="card">
