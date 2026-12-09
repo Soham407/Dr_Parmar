@@ -126,3 +126,22 @@
 
   gtag('config', 'UA-152517512-1');
 </script>
+<script>
+/* Accessibility: show the focus ring on embedded maps/videos when reached with the keyboard
+   (browsers never mark a focused cross-origin iframe as :focus) */
+(function () {
+  var byKeyboard = false;
+  document.addEventListener('keydown', function (e) { if (e.key === 'Tab') byKeyboard = true; }, true);
+  document.addEventListener('mousedown', function () { byKeyboard = false; }, true);
+  window.addEventListener('blur', function () {
+    setTimeout(function () {
+      var a = document.activeElement;
+      if (byKeyboard && a && a.tagName === 'IFRAME') a.classList.add('iframe-has-focus');
+    }, 0);
+  });
+  window.addEventListener('focus', function () {
+    var f = document.querySelectorAll('iframe.iframe-has-focus');
+    for (var i = 0; i < f.length; i++) f[i].classList.remove('iframe-has-focus');
+  });
+})();
+</script>

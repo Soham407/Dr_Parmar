@@ -635,7 +635,7 @@
                     </div>
 
                     <div class="col-lg-6 col-xs-6" style="text-align:center">
-                        <a href="tel:+16194266891" aria-label="Call (619) 426-6891"><img src="images/heroimg.svg" alt=""
+                        <a href="tel:+16194266891" aria-label="Se habla español: call 619-426-6891"><img src="images/heroimg.svg" alt=""
                             style="max-width:50%;height:auto; margin-bottom:20px;" loading="lazy"></a>
                         <h2 class="h4" style="color:#000;margin-bottom:10px; font-weight:800; t">Best Rated Dentist in Chula Vista,
                             San Diego.</h2>

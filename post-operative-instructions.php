@@ -180,10 +180,10 @@
 
                     <!-- Language Filter -->
                     <div class="language-filter">
-                        <button class="btn-english active" onclick="switchLanguage('english')">
+                        <button type="button" class="btn-english active" aria-pressed="true" onclick="switchLanguage('english')">
                             <i class="fa fa-flag" aria-hidden="true"></i> English
                         </button>
-                        <button class="btn-spanish" onclick="switchLanguage('spanish')">
+                        <button type="button" class="btn-spanish" aria-pressed="false" lang="es" onclick="switchLanguage('spanish')">
                             <i class="fa fa-flag" aria-hidden="true"></i> Español
                         </button>
                     </div>
@@ -387,7 +387,7 @@
                     </div>
 
                     <!-- SPANISH CONTENT -->
-                    <div class="content-spanish">
+                    <div class="content-spanish" lang="es">
 
                         <!-- 1. Deep Cleaning - Spanish -->
                         <div class="instruction-section">
@@ -605,6 +605,9 @@
               document.querySelector('.content-english').classList.remove('active');
               document.querySelector('.content-spanish').classList.remove('active');
               
+              document.querySelector('.btn-english').setAttribute('aria-pressed', language === 'english' ? 'true' : 'false');
+              document.querySelector('.btn-spanish').setAttribute('aria-pressed', language === 'english' ? 'false' : 'true');
+
               // Add active class to selected language
               if (language === 'english') {
                   document.querySelector('.btn-english').classList.add('active');

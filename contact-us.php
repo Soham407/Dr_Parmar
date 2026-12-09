@@ -1085,7 +1085,7 @@ session_start();
                                     style='border: 0' /></a></div>
                         <script>(function (d) { var script = d.createElement('script'); script.type = 'text/javascript'; script.async = true; script.src = 'https://offsiteschedule.zocdoc.com/plugin/embed'; var s = d.getElementsByTagName('script')[0]; s.parentNode.insertBefore(script, s); })(document);</script>
 
-                        <a href="tel:+16194266891" aria-label="Call (619) 426-6891"><img src="images/heroimg.svg" alt="" class="call-to-action-img" loading="lazy"></a>
+                        <a href="tel:+16194266891" aria-label="Se habla español: call 619-426-6891"><img src="images/heroimg.svg" alt="" class="call-to-action-img" loading="lazy"></a>
                     </div>
                 </div>
                 <div class="office-hours">

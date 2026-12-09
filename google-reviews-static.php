@@ -20,7 +20,7 @@ echo '<span class="rating-value">' . $overall_rating . '</span> ';
 echo '<span class="stars" role="img" aria-label="Rated ' . $overall_rating . ' out of 5 stars">' . str_repeat('★', 5) . '</span>';
 echo '</div>';
 echo '<div class="powered-by">powered by <img src="https://www.gstatic.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg" alt="Google"></div>';
-echo '<a href="' . $business_url . '" class="review-button" target="_blank" rel="noopener noreferrer">review us on Google</a>';
+echo '<a href="' . $business_url . '" class="review-button" target="_blank" rel="noopener noreferrer">review us on Google<span class="a11y-hidden-text"> (opens in a new tab)</span></a>';
 echo '</div>'; // end .widget-header
 
 // -- WIDGET SLIDER (Right Side) --

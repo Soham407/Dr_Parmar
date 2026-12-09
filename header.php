@@ -36,6 +36,8 @@ html body :focus-visible {
     text-decoration: none;
 }
 .skip-link:focus { top: 8px; }
+html body iframe.iframe-has-focus { outline: 2px solid #1a1a1a !important; outline-offset: 2px; box-shadow: 0 0 0 4px #c8ad56 !important; }
+.a11y-hidden-text { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 h1.about-heading { line-height: 1.5; margin-bottom: 1rem; }
 html body #main-content:focus, html body #main-content:focus-visible { outline: none !important; box-shadow: none !important; }
 </style>

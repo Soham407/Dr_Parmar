@@ -152,7 +152,7 @@
             <div class="container" style="padding-top:35px;padding-bottom:35px">
                 <h2 class="h4" style="text-align:center;width:100%;font-weight:bold">NEW PATIENT FORMS </h2>
                 <p style="color:#444;font-weight:bold;text-align:center;margin-top:20px">Please take a minute to print and fill out the patient information form before your first appointment:</p>
-                <p style="text-align:   center"><a href="patientinformation.pdf" class="btn btn-primary banner-book-appointment" style="margin-top:0;margin-bottom:0" target="_blank">Patient Form  PDF (PLEASE ASK FOR NEW PATIENT PAPER WORK) </a></p>
+                <p style="text-align:   center"><a href="patientinformation.pdf" class="btn btn-primary banner-book-appointment" style="margin-top:0;margin-bottom:0" target="_blank">Patient Form  PDF (PLEASE ASK FOR NEW PATIENT PAPER WORK) <span class="a11y-hidden-text">(PDF, opens in a new tab)</span></a></p>
                 <p style="color:#444;text-align:center">If you're unable to open PDF files, you can get Adobe Reader&reg; for free.</p>
             </div>
        </div>
