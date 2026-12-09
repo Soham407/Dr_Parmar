@@ -5,6 +5,12 @@ $business_url = "https://www.google.com/search?q=Dr.+Parmar+Family+Dentist+Chula
 $overall_rating = "4.9";
 $total_reviews = "350+";
 
+// Slider dots: 24x24 tap area (WCAG 2.2 target size) while the visible dot stays 8px
+echo '<style>
+.google-reviews-widget { --swiper-pagination-bullet-horizontal-gap: 0px; --swiper-pagination-bottom: 0px; }
+.google-reviews-widget .swiper-pagination-bullet { box-sizing: content-box; border: 8px solid transparent; background-clip: content-box; }
+</style>';
+
 echo '<div class="widget-header">';
 // Using the same generic logo SVG as before
 echo '<div class="business-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM191.1 191.1c11.2-11.2 29.3-11.2 40.5 0L256 215.5l24.4-24.4c11.2-11.2 29.3-11.2 40.5 0s11.2 29.3 0 40.5L296.5 256l24.4 24.4c11.2 11.2 11.2 29.3 0 40.5s-29.3 11.2-40.5 0L256 296.5l-24.4 24.4c-11.2 11.2-29.3 11.2-40.5 0s-11.2-29.3 0-40.5L215.5 256l-24.4-24.4c-11.2-11.2-11.2-29.3 0-40.5z"/></svg></div>';
