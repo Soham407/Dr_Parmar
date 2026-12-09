@@ -593,8 +593,8 @@
             style="display:none;visibility:hidden"></iframe></noscript>
 
     <?php
-    include "plugin/plugin.php";
-    include "header.php"; ?>
+    include "header.php";
+    include "plugin/plugin.php"; ?>
 
     <div class="banner">
         <div class="container">
@@ -637,8 +637,8 @@
                     <div class="col-lg-6 col-xs-6" style="text-align:center">
                         <a href="tel:+16194266891" aria-label="Call (619) 426-6891"><img src="images/heroimg.svg" alt=""
                             style="max-width:50%;height:auto; margin-bottom:20px;" loading="lazy"></a>
-                        <h4 style="color:#000;margin-bottom:10px; font-weight:800; t">Best Rated Dentist in Chula Vista,
-                            San Diego.</h4>
+                        <h2 class="h4" style="color:#000;margin-bottom:10px; font-weight:800; t">Best Rated Dentist in Chula Vista,
+                            San Diego.</h2>
 
                     </div>
 
@@ -746,19 +746,19 @@
                 <div class="row">
                     <div class="col-md-4" style="text-align:center;padding-left:0;padding-right:0">
                         <img src="images/home/tooth.png" alt="tooth" style="padding:5px;">
-                        <h4 style="color:#1a1a1a;margin-top:20px;">Where Art meets Dentistry</h4>
+                        <h3 class="h4" style="color:#1a1a1a;margin-top:20px;">Where Art meets Dentistry</h3>
                         <hr style="width:30%;border:3px solid #000">
                     </div>
 
                     <div class="col-md-4" style="text-align:center;padding-left:0;padding-right:0">
                         <img src="images/home/smiling.png" alt="smiling" style="padding:8px;">
-                        <h4 style="color:#1a1a1a;margin-top:20px;">Where Passion and Smiles Work Together</h4>
+                        <h3 class="h4" style="color:#1a1a1a;margin-top:20px;">Where Passion and Smiles Work Together</h3>
                         <hr style="width:30%;border:3px solid #000">
                     </div>
 
                     <div class="col-md-4" style="text-align:center;padding-left:0;padding-right:0">
                         <img src="images/home/helping.png" alt="helping">
-                        <h4 style="color:#1a1a1a;margin-top:20px;">We treat you like family</h4>
+                        <h3 class="h4" style="color:#1a1a1a;margin-top:20px;">We treat you like family</h3>
                         <hr style="width:30%;border:3px solid #000">
                     </div>
                 </div>
@@ -793,8 +793,8 @@
                         <div class="item">
                             <div class="pad15">
                                 <a href="about-us.php#drparmar">
-                                    <img src="images/home/avani-parmar.png" alt="avani-parmar">
-                                    <h5 style="margin-top:30px;color:#666;">Dr. Avani Parmar</h5>
+                                    <img src="images/home/avani-parmar.png" alt="">
+                                    <h3 class="h5" style="margin-top:30px;color:#666;">Dr. Avani Parmar</h3>
                                 </a>
                             </div>
 
@@ -803,9 +803,9 @@
                         <div class="item">
                             <div class="pad15">
                                 <a href="about-us.php#drshah">
-                                    <img src="images/home/nirmal-shah1.png" alt="nirmal-shah"
+                                    <img src="images/home/nirmal-shah1.png" alt=""
                                         style="width: 100%; max-width: 200px; height: auto; border-radius: 50%; display: block; margin: 0 auto;">
-                                    <h5 style="margin-top:30px;color:#666">Dr. Nirmal Shah</h5>
+                                    <h3 class="h5" style="margin-top:30px;color:#666">Dr. Nirmal Shah</h3>
                                 </a>
                             </div>
                         </div>
@@ -814,8 +814,8 @@
                         <div class="item">
                             <div class="pad15">
                                 <a href="about-us.php#drarshiya">
-                                    <img src="images/home/arshiya.png" alt="Dr. Arshiya Sharafi">
-                                    <h5 style="margin-top:30px;color:#666">Dr. Arshiya Sharafi</h5>
+                                    <img src="images/home/arshiya.png" alt="">
+                                    <h3 class="h5" style="margin-top:30px;color:#666">Dr. Arshiya Sharafi</h3>
                                 </a>
                             </div>
                         </div>
@@ -823,8 +823,8 @@
                         <div class="item">
                             <div class="pad15">
                                 <a href="about-us.php#drthomas">
-                                    <img src="images/home/drthomas.png" alt="Dr. Thomas Acierno">
-                                    <h5 style="margin-top:30px;color:#666">Dr. Thomas Acierno</h5>
+                                    <img src="images/home/drthomas.png" alt="">
+                                    <h3 class="h5" style="margin-top:30px;color:#666">Dr. Thomas Acierno</h3>
                                 </a>
                             </div>
                         </div>
@@ -832,49 +832,49 @@
                         <!-- <div class="item">
                     <div class="pad15">
                         <a href="about-us.php#vazquez">
-                        <img src="images/home/beatriz-avina-%20vazquez.png" alt="beatriz-avina">
-                        <h5 style="margin-top:30px;color:#666">Beatriz-Avina Vazquez</h5>
+                        <img src="images/home/beatriz-avina-%20vazquez.png" alt="">
+                        <h3 class="h5" style="margin-top:30px;color:#666">Beatriz-Avina Vazquez</h3>
                         </a>
                     </div>
                 </div> -->
                         <!--  <div class="item">
                     <div class="pad15">
                         <a href="about-us.php#pamcollier">
-                        <img src="images/home/pam-collier.png" alt="pam-collier">
-                        <h5 style="margin-top:30px;color:#666">Pamela Collier</h5>
+                        <img src="images/home/pam-collier.png" alt="">
+                        <h3 class="h5" style="margin-top:30px;color:#666">Pamela Collier</h3>
                         </a>
                     </div>
                 </div> -->
                         <div class="item">
                             <div class="pad15">
                                 <a href="about-us.php#patricia">
-                                    <img src="images/home/patricia.png" alt="patricia">
-                                    <h5 style="margin-top:30px;color:#666">Patricia Banuelos</h5>
+                                    <img src="images/home/patricia.png" alt="">
+                                    <h3 class="h5" style="margin-top:30px;color:#666">Patricia Banuelos</h3>
                                 </a>
                             </div>
                         </div>
                         <div class="item">
                             <div class="pad15">
                                 <a href="about-us.php#sandra">
-                                    <img src="images/home/sandra-rickel.png" alt="sandra-rickel">
-                                    <h5 style="margin-top:30px;color:#666">Sandra Rickel</h5>
+                                    <img src="images/home/sandra-rickel.png" alt="">
+                                    <h3 class="h5" style="margin-top:30px;color:#666">Sandra Rickel</h3>
                                 </a>
                             </div>
                         </div>
                         <div class="item">
                             <div class="pad15">
                                 <a href="about-us.php#noriko">
-                                    <img src="images/home/Elia.png" alt="Elia_Muchacha"
+                                    <img src="images/home/Elia.png" alt=""
                                         style="width: 100%; max-width: 200px; height: auto; border-radius: 50%; display: block; margin: 0 auto;">
-                                    <h5 style="margin-top:30px;color:#666">Elia Muchacha</h5>
+                                    <h3 class="h5" style="margin-top:30px;color:#666">Elia Muchacha</h3>
                                 </a>
                             </div>
                         </div>
                         <div class="item">
                             <div class="pad15">
                                 <a href="about-us.php#bella">
-                                    <img src="images/home/Bella.png" alt="Bella">
-                                    <h5 style="margin-top:30px;color:#666">Bella</h5>
+                                    <img src="images/home/Bella.png" alt="">
+                                    <h3 class="h5" style="margin-top:30px;color:#666">Bella</h3>
                                 </a>
                             </div>
                         </div>
@@ -985,7 +985,7 @@
             <div class="container">
                <div class="col-md-12" style="text-align:center">
                    <h2 style="color:#222">TESTIMONIALS</h2>
-                   <h4 style="font-weight:bold;color:#fff;text-shadow: 5px 3px 4px #555">What our patients say about us</h4>
+                   <h3 class="h4" style="font-weight:bold;color:#fff;text-shadow: 5px 3px 4px #555">What our patients say about us</h3>
                     <hr style="width:15%;border:3px solid #c8ad56">
                </div>
                 
@@ -1026,7 +1026,7 @@
             <div class="col-md-12" style="text-align:center">
                 <h2 style="color:#222">VIDEO TESTIMONIALS</h2>
                 <hr style="width:15%;border:3px solid #c8ad56">
-                <h4>What our patients say about us</h4>
+                <h3 class="h4">What our patients say about us</h3>
                 <hr style="width:15%;border:3px solid #c8ad56">
             </div>
 
@@ -1146,7 +1146,7 @@
                 <div class="col-md-6" style="text-align:center;padding-top:50px;padding-bottom:50px">
                     <img src="images/home/bigyellowdot.PNG" alt="bigyellowdot">
                     <div style="text-align:center;margin-top:20px;">
-                        <h4 style="font-weight:bold">OFFICE VISITS</h4>
+                        <h3 class="h4" style="font-weight:bold">OFFICE VISITS</h3>
                         <p style="font-size:14pt;margin-top:10px;color:#222">Your first visit is all About YOU:</p>
                         <p style="font-size:14pt;margin-top:10px;color:#444">Your Comfort, Your Happiness, and Your
                             Health</p>

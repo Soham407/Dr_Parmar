@@ -46,7 +46,7 @@
        </div> -->
 
        <div class="container" style="padding-top:25px;padding-bottom:35px">
-           <h4 style="text-align:center;font-weight:bold">Major Insurance Providers Accepted</h4>
+           <h2 class="h4" style="text-align:center;font-weight:bold">Major Insurance Providers Accepted</h2>
            <!-- <p style="text-align:center;color:#444;max-width:900px;margin:12px auto;">At Dr. Parmar's office, we accept most PPO plans. Below are some of the providers we commonly work with. If you don't see your carrier listed, please contact our office.</p> -->
            <p style="text-align:center;color:#444;max-width:900px;margin:12px auto;">Dr. Parmar’s Dental Office is a Preferred Dentist for Delta Dental PPO and most other PPO insurances. If you do not see your insurance carrier listed, please contact our office.</p>
 
@@ -77,7 +77,7 @@
                 <div class="row">
                     <div class="col-md-6" style="text-align:center;padding-top:50px;padding-bottom:50px">
                         <img src="images/home/bigyellowdot.PNG" alt="">
-                        <div style="text-align:center;margin-top:20px;"><h4 style="font-weight:bold">OFFICE VISITS</h4>
+                        <div style="text-align:center;margin-top:20px;"><h2 class="h4" style="font-weight:bold">OFFICE VISITS</h2>
                         <p style="font-size:14pt;margin-top:10px;color:#222">Your first visit is all about YOU:</p>
                         <p style="font-size:16pt;margin-top:10px;color:#444">Your Comfort, Your Happiness, and Your Health</p>
                             </div>
@@ -110,7 +110,7 @@
        
         <div class="home-testimonials">
             <div class="container" style="padding-top:35px;padding-bottom:35px">
-                <h4 style="text-align:center;width:100%;font-weight:bold">ONLINE SERVICES</h4>
+                <h2 class="h4" style="text-align:center;width:100%;font-weight:bold">ONLINE SERVICES</h2>
                 
                 <p style="font-weight:bold;text-align:center;margin-top:20px">CONVINIENT AND SECURE SERVICES WITH OUR DENTAL SOFTWARE </p>
                 
@@ -137,7 +137,7 @@
        
        <div class="home-about">
            <div class="container" style="padding-top:35px;padding-bottom:35px">
-               <h4 style="text-align:center;width:100%;font-weight:bold">AFFORDABLE PAYMENT PLANS</h4>
+               <h2 class="h4" style="text-align:center;width:100%;font-weight:bold">AFFORDABLE PAYMENT PLANS</h2>
                <p style="margin-top:20px;color:#444">Your smile is yours forever, and we want to make it as easy as possible for you to receive the best dental care when you need it.</p>
                
                <p style="font-weight:bold;text-align:center;margin-top:20px">OUR PRACTICE ACCEPTS ALL MAJOR CREDIT CARDS AND MOST PPO INSURANCE PLANS.</p>
@@ -150,7 +150,7 @@
        
         <div class="home-testimonials">
             <div class="container" style="padding-top:35px;padding-bottom:35px">
-                <h4 style="text-align:center;width:100%;font-weight:bold">NEW PATIENT FORMS </h4>
+                <h2 class="h4" style="text-align:center;width:100%;font-weight:bold">NEW PATIENT FORMS </h2>
                 <p style="color:#444;font-weight:bold;text-align:center;margin-top:20px">Please take a minute to print and fill out the patient information form before your first appointment:</p>
                 <p style="text-align:   center"><a href="patientinformation.pdf" class="btn btn-primary banner-book-appointment" style="margin-top:0;margin-bottom:0" target="_blank">Patient Form  PDF (PLEASE ASK FOR NEW PATIENT PAPER WORK) </a></p>
                 <p style="color:#444;text-align:center">If you're unable to open PDF files, you can get Adobe Reader&reg; for free.</p>

@@ -71,7 +71,7 @@ include "config.php";
           <!-- Modal Header -->
           <div class="modal-header" style="background-color : #b00000; color : #ffffff;" id="header-div">
             <button type="button" onclick="backDiv()" id="backbutton" aria-label="Back" style="margin-right : 10px;margin-top : 7px;cursor : pointer;display : none;background : none;border : 0;padding : 0;line-height : 0"><img src="plugin/images/left-arrow.png" alt="" width="20" height="20"></button>
-            <h4 class="modal-title" id="smilesnap-title">Start Virtual Appointment</h4>
+            <h2 class="h4 modal-title" id="smilesnap-title">Start Virtual Appointment</h2>
             <button type="button" class="close" data-dismiss="modal" id="close" aria-label="Close">&times;</button>
           </div>
 
@@ -90,7 +90,7 @@ include "config.php";
                                   <img src="" alt="Avatar" style="width:100%;margin-top : 10px;" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
-                                    <h6>Get Info Without the Office Visit</h6>
+                                    <h3 class="h6">Get Info Without the Office Visit</h3>
                                     <p>Here how it's work...</p>
                              </div>
                            </div>
@@ -158,7 +158,7 @@ include "config.php";
                                   <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
-                                    <h6>Patient Information</h6>
+                                    <h3 class="h6">Patient Information</h3>
                                     <p>Safe and Secure...</p>
                                  
                              </div>
@@ -194,7 +194,7 @@ include "config.php";
                                   <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
-                                    <h6>Based on your response</h6>
+                                    <h3 class="h6">Based on your response</h3>
                                     <p>Answer the appropriate question</p>
                                  
                              </div>
@@ -270,7 +270,7 @@ include "config.php";
                                   <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
-                                    <h6>FIRST WASH YOUR HANDS</h6>
+                                    <h3 class="h6">FIRST WASH YOUR HANDS</h3>
                                     <p>You may also use Spoons to do this...</p>
                                  
                              </div>
@@ -296,7 +296,7 @@ include "config.php";
                                   <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10 col-9">
-                                    <h6>Based on your response</h6>
+                                    <h3 class="h6">Based on your response</h3>
                                     <p>Answer the appropriate question</p>
                                  
                              </div>
@@ -306,7 +306,7 @@ include "config.php";
                          <div class="card">
                             <div class="col-md-12 col-xs-12 row">
                                 <div class="col-md-10 col-xs-10 col-9" style="padding : 0">
-                                    <h6>On the next screen, we will take 5 photographs.</h6>
+                                    <h3 class="h6">On the next screen, we will take 5 photographs.</h3>
                                     <h7>This will help the doctor to get you an accurate treatment plan. </h7>
                                 </div>
                                 <div class="col-md-2 col-xs-2 col-3">
@@ -351,7 +351,7 @@ include "config.php";
                    <div id="page6" style="display : none">
                        <div class="col-md-12 col-xs-12 row">
                                 <div class="col-md-10 col-xs-10 col-9" style="padding : 0">
-                                    <h6>On this screen, we'll take 5 pics</h6>
+                                    <h3 class="h6">On this screen, we'll take 5 pics</h3>
                                 </div>
                                 <div class="col-md-2 col-xs-2 col-3">
                                     <img src="plugin/images/camera.png" alt="Smile" style="width:50%;margin-top : 2px">     
@@ -434,7 +434,7 @@ include "config.php";
                                   <img src="" alt="" style="width:100%;margin-top : 10px;border-radius : 50%" name="logo">       
                              </div>
                              <div class="col-md-10">
-                                    <h6>You're Done</h6>
+                                    <h3 class="h6">You're Done</h3>
                                     <p id="doctorname">Doctor will email your personal assessment soon! We'll text you when it's ready :)</p>
                                  
                              </div>

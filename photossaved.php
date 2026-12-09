@@ -42,8 +42,8 @@
             </div>
        </div>
        <div class="container" style="margin-top:60px;margin-bottom:80px">
-           <h4 style="text-align:center;width:100%;font-weight:bold">Photos Saved</h4>
-           <h6 style="text-align:center;width:100%;">Thank you. Your Dentist will contact you soon.</h6>
+           <h2 class="h4" style="text-align:center;width:100%;font-weight:bold">Photos Saved</h2>
+           <p class="h6" style="text-align:center;width:100%;">Thank you. Your Dentist will contact you soon.</p>
            
        </div>
 

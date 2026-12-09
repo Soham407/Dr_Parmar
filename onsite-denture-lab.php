@@ -42,7 +42,7 @@
             </div>
        </div>
        <div class="container" style="margin-top:60px;margin-bottom:80px">
-           <h4 style="text-align:center;width:100%;font-weight:bold">SAME DAY DENTURE REPAIR &amp; RELINES</h4>
+           <h2 class="h4" style="text-align:center;width:100%;font-weight:bold">SAME DAY DENTURE REPAIR &amp; RELINES</h2>
            <p style="margin-top:40px;font-size:14pt;color:#444">Our in-office denture laboratory expedites the process of creating customized smiles and allow us to serve you in a more efficient manner. We are able to perform same-day relines on your dentures and denture repairs in several hours, in most cases.</p>
            
            <p  style="font-size:14pt;color:#444">Our lab produces aesthetic appliances for a variety of dental procedures. These appliances include complete and partial dentures, mouthguards and other prosthetics. After taking an impression or mold of the patient's teeth, our laboratory technician creates model of the patient's mouth using plaster molds. The technician then places the model in a device that replicates the bite and movement of the patient's jaw. This model serves as the basis for producing the required appliance(s).</p>

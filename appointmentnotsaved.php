@@ -42,7 +42,7 @@
             </div>
        </div>
        <div class="container" style="margin-top:60px;margin-bottom:80px">
-           <h4 style="text-align:center;width:100%;font-weight:bold">Appointment not saved</h4>
+           <h2 class="h4" style="text-align:center;width:100%;font-weight:bold">Appointment not saved</h2>
            
        </div>
 

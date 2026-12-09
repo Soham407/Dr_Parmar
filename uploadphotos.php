@@ -44,7 +44,7 @@
             </div>
        </div>
        <div class="container" style="margin-top:60px;margin-bottom:80px">
-           <h4 style="text-align:center;width:100%;font-weight:bold">Upload Your Photos</h4>
+           <h2 class="h4" style="text-align:center;width:100%;font-weight:bold">Upload Your Photos</h2>
            
            <div class="col-lg-12 col-xs-12" style="text-align:center">
               <button type="button" class="btn btn-primary banner-book-appointment" data-toggle="modal" data-target="#smilesnapmodal">

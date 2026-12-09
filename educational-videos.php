@@ -42,7 +42,7 @@
             border-bottom: 3px solid #c8ad56;
         }
 
-        .video-section h4 {
+        .video-section h2 {
             color: #444;
             font-weight: 600;
             margin-top: 30px;
@@ -195,7 +195,7 @@
                 padding: 15px 0;
             }
             
-            .video-section h4 {
+            .video-section h2 {
                 font-size: 16px;
                 margin-top: 20px;
                 margin-bottom: 12px;
@@ -225,7 +225,7 @@
                 padding: 8px 12px;
             }
             
-            .video-section h4 {
+            .video-section h2 {
                 font-size: 15px;
             }
             
@@ -265,7 +265,7 @@
 
                     <!-- Brushing Techniques -->
                     <div class="video-section">
-                        <h4>Brushing Techniques</h4>
+                        <h2 class="h4">Brushing Techniques</h2>
                         <div class="video-container">
                             <iframe title="Brushing Techniques video" src="https://www.youtube.com/embed/jsGJz9YW91Q" allowfullscreen></iframe>
                         </div>
@@ -273,7 +273,7 @@
 
                     <!-- How to Floss -->
                     <div class="video-section">
-                        <h4>How to Floss</h4>
+                        <h2 class="h4">How to Floss</h2>
                         <div class="video-container">
                             <iframe title="How to Floss video" src="https://www.youtube.com/embed/cS0zuqlj9eE" allowfullscreen></iframe>
                         </div>
@@ -281,7 +281,7 @@
 
                     <!-- Scaling and Root Planing -->
                     <div class="video-section">
-                        <h4>Scaling and Root Planing</h4>
+                        <h2 class="h4">Scaling and Root Planing</h2>
                         <div class="video-container">
                             <iframe title="Scaling and Root Planing video" src="https://www.youtube.com/embed/MU0oEm1akY8" allowfullscreen></iframe>
                         </div>
@@ -292,7 +292,7 @@
 
                     <!-- Laser -->
                     <div class="video-section">
-                        <h4>Laser</h4>
+                        <h2 class="h4">Laser</h2>
                         <div class="video-container">
                             <iframe title="Laser video" src="https://www.youtube.com/embed/BqWxl9NwDgc" allowfullscreen></iframe>
                         </div>
@@ -300,7 +300,7 @@
 
                     <!-- Oral Spirochete -->
                     <div class="video-section">
-                        <h4>Oral Spirochete</h4>
+                        <h2 class="h4">Oral Spirochete</h2>
                         <div class="video-container">
                             <iframe title="Oral Spirochete video" src="https://www.youtube.com/embed/oKRYysODzBM" allowfullscreen></iframe>
                         </div>
@@ -308,7 +308,7 @@
 
                     <!-- Antibiotics After Deep Cleaning -->
                     <div class="video-section">
-                        <h4>Antibiotics After Deep Cleaning</h4>
+                        <h2 class="h4">Antibiotics After Deep Cleaning</h2>
                         <div class="video-container">
                             <iframe title="Antibiotics After Deep Cleaning video" src="https://www.youtube.com/embed/B4qC34F3mT4" allowfullscreen></iframe>
                         </div>
@@ -316,7 +316,7 @@
 
                     <!-- Deep Cleaning -->
                     <div class="video-section">
-                        <h4>Deep Cleaning</h4>
+                        <h2 class="h4">Deep Cleaning</h2>
                         <div class="image-grid-2x2">
                             <div class="image-container">
                                 <img src="images/education/DeepCleaning1.jpg" alt="Deep Cleaning 1">
@@ -340,7 +340,7 @@
 
                     <!-- Crown -->
                     <div class="video-section">
-                        <h4>Crown</h4>
+                        <h2 class="h4">Crown</h2>
                         <div class="video-container">
                             <iframe title="Crown video" src="https://www.youtube.com/embed/OqYAB5YEYmo" allowfullscreen></iframe>
                         </div>
@@ -348,7 +348,7 @@
 
                     <!-- Root Canal -->
                     <div class="video-section">
-                        <h4>Root Canal</h4>
+                        <h2 class="h4">Root Canal</h2>
                         <div class="video-container">
                             <iframe title="Root Canal video" src="https://www.youtube.com/embed/pQsd5nc6hAA" allowfullscreen></iframe>
                         </div>
@@ -356,7 +356,7 @@
 
                     <!-- Stages of Tooth Decay -->
                     <div class="video-section">
-                        <h4>Stages of Tooth Decay</h4>
+                        <h2 class="h4">Stages of Tooth Decay</h2>
                         <div class="image-grid-1x2">
                             <div class="image-container">
                                 <img src="images/education/Stages of tooth decay.jpg" alt="Stages of Tooth Decay">
@@ -369,7 +369,7 @@
 
                     <!-- Extraction and Bone Graft and Implants -->
                     <div class="video-section">
-                        <h4>Extraction and Bone Graft and Implants</h4>
+                        <h2 class="h4">Extraction and Bone Graft and Implants</h2>
                         <div class="video-container">
                             <iframe title="Extraction and Bone Graft and Implants video" src="https://www.youtube.com/embed/8eofvci8gRw" allowfullscreen></iframe>
                         </div>
@@ -377,7 +377,7 @@
 
                     <!-- Effects of Teeth Loss -->
                     <div class="video-section">
-                        <h4>Effects of Teeth Loss</h4>
+                        <h2 class="h4">Effects of Teeth Loss</h2>
                         <div class="video-container">
                             <iframe title="Effects of Teeth Loss video" src="https://www.youtube.com/embed/eEFE2PABwrw" allowfullscreen></iframe>
                         </div>
@@ -385,7 +385,7 @@
 
                     <!-- Partial -->
                     <div class="video-section">
-                        <h4>Partial Denture</h4>
+                        <h2 class="h4">Partial Denture</h2>
                         <div class="video-container">
                             <iframe title="Partial Denture video" src="https://www.youtube.com/embed/zETq5LK7E7w" allowfullscreen></iframe>
                         </div>
@@ -393,7 +393,7 @@
 
                     <!-- Immediate Denture -->
                     <div class="video-section">
-                        <h4>Immediate Denture</h4>
+                        <h2 class="h4">Immediate Denture</h2>
                         <div class="video-container">
                             <iframe title="Immediate Denture video" src="https://www.youtube.com/embed/36zcQQ76puc" allowfullscreen></iframe>
                         </div>
@@ -401,7 +401,7 @@
 
                     <!-- Snap on Denture -->
                     <div class="video-section">
-                        <h4>Snap on Denture</h4>
+                        <h2 class="h4">Snap on Denture</h2>
                         <div class="shorts-container">
                             <iframe src="https://www.youtube.com/embed/6hnqTyXMp6E" title="Snap on Denture (Shorts)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
@@ -409,7 +409,7 @@
 
                     <!-- All on X Fixed -->
                     <div class="video-section">
-                        <h4>All on X Fixed</h4>
+                        <h2 class="h4">All on X Fixed</h2>
                         <div class="video-container">
                             <iframe title="All on X Fixed video" src="https://www.youtube.com/embed/P3NXmheeG6A" allowfullscreen></iframe>
                         </div>
@@ -417,7 +417,7 @@
 
                     <!-- Teeth Alignment - Invisalign -->
                     <div class="video-section">
-                        <h4>Invisalign</h4>
+                        <h2 class="h4">Invisalign</h2>
                         <div class="video-container">
                             <iframe title="Invisalign video" src="https://www.youtube.com/embed/oT06O1Qej7E" allowfullscreen></iframe>
                         </div>
@@ -425,7 +425,7 @@
 
                     <!-- Invisalign Virtual Care -->
                     <div class="video-section">
-                        <h4>Invisalign Virtual Care</h4>
+                        <h2 class="h4">Invisalign Virtual Care</h2>
                         <div class="video-container">
                             <iframe title="Invisalign Virtual Care video" src="https://www.youtube.com/embed/GoBWBKHKshs" allowfullscreen></iframe>
                         </div>

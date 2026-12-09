@@ -62,7 +62,7 @@ object-fit: cover;
 
 <hr>
 
-					<h4 style="color:#7d6829; margin-top:20px;">Real Patient Results</h4>
+					<h3 class="h4" style="color:#7d6829; margin-top:20px;">Real Patient Results</h3>
 					<div class="row case-container">
 						<div class="col-xs-6 col-sm-6">
 							<img src="images/Invisalign/Before 4.JPG" alt="Teeth with gap before Invisalign" class="gallery-img">
@@ -72,12 +72,12 @@ object-fit: cover;
 							<img src="images/Invisalign/After 4.JPG" alt="Teeth gap closed after Invisalign" class="gallery-img">
 							<div class="gallery-label">After</div>
 						</div>
-					</div><h5 class="section-title">Why choose Invisalign?</h5>
+					</div><h4 class="h5 section-title">Why choose Invisalign?</h4>
 <div class="video-responsive" aria-label="Why choose Invisalign video">
 <iframe src="https://www.youtube.com/embed/65vE29umTZE?rel=0" title="Why choose Invisalign?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-					<h5 class="section-title" style="margin-top:30px;">More Transformations</h5>
+					<h4 class="h5 section-title" style="margin-top:30px;">More Transformations</h4>
 					
 					<div class="row case-container">
 						<div class="col-xs-6 col-sm-6">
@@ -101,12 +101,12 @@ object-fit: cover;
 </div>
 </div>
 
-<h5 class="section-title">Get Your Oral Health Straight</h5>
+<h4 class="h5 section-title">Get Your Oral Health Straight</h4>
 <div class="video-responsive" aria-label="Oral Health Invisalign video">
 <iframe src="https://www.youtube.com/embed/itvwhEKHWEU?si=oF6x7hOYKy1MXAlZ" title="Get Your Oral Health Straight with Invisalign" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-<h5 class="section-title" style="margin-top:30px;">More Transformations</h5>
+<h4 class="h5 section-title" style="margin-top:30px;">More Transformations</h4>
 
 <div class="row case-container">
 <div class="col-xs-6 col-sm-6">
@@ -153,7 +153,7 @@ object-fit: cover;
 </div>
 
 <div style="margin-top:25px;">
-<h4 class="section-title">Why Choose Us</h4>
+<h3 class="h4 section-title">Why Choose Us</h3>
 <ul style="padding-left:18px;">
 <li><i class="fa fa-check icon-check" aria-hidden="true"></i>Preferred Invisalign Provider with personalized treatment plans</li>
 <li><i class="fa fa-check icon-check" aria-hidden="true"></i>Digital scans — no messy impressions</li>
@@ -169,7 +169,7 @@ object-fit: cover;
 
 <div class="col-md-4">
 <div style="border:2px solid #c8ad56; border-radius:10px; padding:18px; position:sticky; top:20px;">
-<h4 class="section-title" style="margin-bottom:10px;">Fast Facts</h4>
+<h3 class="h4 section-title" style="margin-bottom:10px;">Fast Facts</h3>
 <p style="margin:0 0 8px 0;"><strong>Provider:</strong> Dr. Parmar's Dental Office</p>
 <p style="margin:0 0 8px 0;"><strong>Location:</strong> Chula Vista, San Diego, CA</p>
 <p style="margin:0 0 8px 0;"><strong>Service:</strong> Invisalign Clear Aligners</p>

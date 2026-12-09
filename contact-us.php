@@ -72,6 +72,8 @@ session_start();
             text-align: center;
             margin-top: 50px;
         }
+        .office-hours-line { margin-top: 0; margin-bottom: .5rem; font-size: 1.25rem; font-weight: 500; line-height: 1.2; }
+
 
 
         @media (min-width: 320px) {
@@ -1088,8 +1090,8 @@ session_start();
                 </div>
                 <div class="office-hours">
                     <h3>Office Hours :</h3>
-                    <h5>Monday - Thursday: 8am - 4pm</h5>
-                    <h5>Friday: 8am - 1pm</h5>
+                    <p class="office-hours-line">Monday - Thursday: 8am - 4pm</p>
+                    <p class="office-hours-line">Friday: 8am - 1pm</p>
                 </div>
             </div>
         </div>

@@ -101,7 +101,7 @@ session_start();
          }
         }
 
-        h4{
+        h4, .content2 .h4{
             text-decoration: underline;
         }
     </style>
@@ -109,21 +109,21 @@ session_start();
 <body>
    <?php include "header.php"; ?>
         <div class="content">
-            <h3><b>Nirmal M. Shah DDS, MPH<br>
-            Avani R. Parmar DMD, AEGD Family Dentistry</b></h3>
+            <p class="h3"><b>Nirmal M. Shah DDS, MPH<br>
+            Avani R. Parmar DMD, AEGD Family Dentistry</b></p>
             <h1 style="font-size:1.75rem;font-weight:500;line-height:1.2"><b>NOTICE OF PRIVACY PRACTICES</b></h1>
             <br>
             <hr>
-            <h5><b>THIS NOTICE DESCRIBES HOW HEALTH INFORMATION ABOUT YOU<br>
+            <p class="h5"><b>THIS NOTICE DESCRIBES HOW HEALTH INFORMATION ABOUT YOU<br>
             MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO<br>
             THIS INFORMATION.
             <br><br>
             PLEASE REVIEW IT CAREFULLY.<br>
-            THE PRIVACY OF YOUR HEALTH INFORMATION IS IMPORTANT TO US.</b></h5>
+            THE PRIVACY OF YOUR HEALTH INFORMATION IS IMPORTANT TO US.</b></p>
             <hr>
         </div>
         <div class="content2">
-            <h4 class="toptitle"><b>OUR LEGAL DUTY</b></h4><br>
+            <h2 class="h4 toptitle"><b>OUR LEGAL DUTY</b></h2><br>
             <p>We are required by applicable federal and state law to maintain the privacy of your health
             information. We are also required to give you this Notice about our privacy practices, our legal
             duties, and your rights concerning your health information. We must follow the privacy practices
@@ -137,7 +137,7 @@ session_start();
             Before we make significant changes in our privacy practices, we will change this Notice and make
             the new Notice is available upon request.</p>
             <hr>
-            <h4><b>USES AND DISCLOSURES OF HEALTH INFORMATION</b></h4>
+            <h2 class="h4"><b>USES AND DISCLOSURES OF HEALTH INFORMATION</b></h2>
             <br>
             <p>We use and disclose your health information for treatment, payment, and healthcare
             operations. For example:
@@ -197,7 +197,7 @@ session_start();
             <b>Appointment Reminders:</b> We may use or disclose your health information to provide you with
             appointment reminders (such as voicemail messages, postcards, or letters).
             <br><br>
-            <h4><b>PATIENT RIGHTS</b></h4>
+            <h2 class="h4"><b>PATIENT RIGHTS</b></h2>
             <br>
             <b>Access:</b> You have the right to look at or get copies of your health information, with limited exceptions. you may request that we provide copies in a format other than photocopies. We will use the format you request unless we cannot practicably do so. You must request in writing to obtain access to your health information. You may obtain a form to request access.
             <br><br>
@@ -226,7 +226,7 @@ session_start();
             must be in writing, and it must explain why the information should be amended. We may deny
             your request under certain circumstances.
             <br><br>
-            <h4><b>QUESTIONS AND COMPLAINTS</b></h4><br>
+            <h2 class="h4"><b>QUESTIONS AND COMPLAINTS</b></h2><br>
             If you want more information about our privacy practices or have questions or concerns, please
             contact us as follows:
             <br><br>

@@ -280,7 +280,7 @@
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;"  id="faq">
 
                    <div class="row">
-<h3 style="border-bottom:1px solid #aaa;width:100%;padding-bottom:10px;">Dental FAQ's</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:100%;padding-bottom:10px;">Dental FAQ's</h2>
 <!--                       <hr style="border:1px solid #000">-->
                        <div class="collapsible">
                        <button type="button" style="border:none;background:none;" >WHAT IS DENTISTRY?</button>    
@@ -519,7 +519,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="dentalcheckup">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Dental Checkups &amp; Teeth Cleaning </h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Dental Checkups &amp; Teeth Cleaning </h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -600,7 +600,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="pediatricdentistry">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Pediatric Dentistry </h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Pediatric Dentistry </h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -682,7 +682,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="sedationdentistry">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Sedation Dentistry </h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Sedation Dentistry </h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -766,7 +766,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="sealants">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Sealants</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Sealants</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -801,7 +801,7 @@
                     
                     
                 <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="mouthguards">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Mouthguards </h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Mouthguards </h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -864,7 +864,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="oralcancerscreening">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Oral Cancer Screening </h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Oral Cancer Screening </h2>
                    <div class="row">
 
 <!--
@@ -914,7 +914,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="advanceddentistry">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Advanced Cosmetic Dentistry </h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Advanced Cosmetic Dentistry </h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -968,7 +968,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="veneers">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Veneers</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Veneers</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -1002,7 +1002,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="denturerepair">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Denture Repair</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Denture Repair</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -1077,7 +1077,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="prosthodontics">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Prosthodontics</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Prosthodontics</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -1211,7 +1211,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="periodontal">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Periodontal Treatments</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Periodontal Treatments</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -1352,7 +1352,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="endodontictherapy">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Endodontic Therapy</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Endodontic Therapy</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -1410,7 +1410,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="crackedteethtreatment">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Cracked Teeth Treatment</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Cracked Teeth Treatment</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -1537,7 +1537,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="invisalign">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Invisalign</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Invisalign</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -1578,7 +1578,7 @@
                     
                     
                     <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="crowns">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Crowns</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Crowns</h2>
                    <div class="row">
 
                        <div class="collapsible">
@@ -1605,7 +1605,7 @@
                </div>
                     
                 <div class="col-md-12" style="padding-top:20px;padding-bottom:20px;display:none"  id="teethinaday">
-<h3 style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Dental Implants &amp; Teeth in a Day</h3>
+<h2 class="h3" style="border-bottom:1px solid #aaa;width:104%;margin-left:-15px;padding-bottom:10px;">Dental Implants &amp; Teeth in a Day</h2>
                    <div class="row">
 
 <!--

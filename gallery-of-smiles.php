@@ -113,7 +113,7 @@
     <div class="container before-after" style="margin-top: 50px; margin-bottom: 50px;">
            <!-- Before and After Gallery -->
            <hr>
-           <h4 class="section-title" style="margin-top:20px; margin-bottom:10px;">Real Patient Results</h4>
+           <h2 class="h4 section-title" style="margin-top:20px; margin-bottom:10px;">Real Patient Results</h2>
            
            <!-- Image Pair 1 -->
            <div class="row" style="margin-bottom: 30px;">

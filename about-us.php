@@ -233,9 +233,9 @@
 
                        <div class="col-md-9" style="border-bottom:5px solid #c8ad56">
 
-                           <div class="col-md-12" style="margin-top:10%"><h3>Meet</h3></div>
+                           <div class="col-md-12" style="margin-top:10%"><h2 class="h3">Meet</h2></div>
 
-                           <div class="col-md-12" style="margin-top:20px"><h3 style="font-weight:bold">Dr. Avani Parmar</h3></div>
+                           <div class="col-md-12" style="margin-top:20px"><h2 class="h3" style="font-weight:bold">Dr. Avani Parmar</h2></div>
 
                        </div>
 
@@ -275,9 +275,9 @@
 
                        <div class="col-md-9" style="border-bottom:5px solid #c8ad56">
 
-                           <div class="col-md-12" style="margin-top:10%"><h3>Meet</h3></div>
+                           <div class="col-md-12" style="margin-top:10%"><h2 class="h3">Meet</h2></div>
 
-                           <div class="col-md-12" style="margin-top:20px"><h3 style="font-weight:bold">Dr. Nirmal Shah</h3></div>
+                           <div class="col-md-12" style="margin-top:20px"><h2 class="h3" style="font-weight:bold">Dr. Nirmal Shah</h2></div>
 
                        </div>
 
@@ -323,10 +323,10 @@
 
                        <div class="col-md-9" style="border-bottom:5px solid #c8ad56">
 
-                           <div class="col-md-12" style="margin-top:10%"><h3>Meet</h3></div>
+                           <div class="col-md-12" style="margin-top:10%"><h2 class="h3">Meet</h2></div>
 
-                           <div class="col-md-12" style="margin-top:20px"><h3 style="font-weight:bold">Dr. Arshiya Sharafi</h3></div>
-                          <div class="col-md-12" style="margin-top:10px"><h6>Oral Surgeon and Implant Specialist, Chula Vista, CA</h6></div>
+                           <div class="col-md-12" style="margin-top:20px"><h2 class="h3" style="font-weight:bold">Dr. Arshiya Sharafi</h2></div>
+                          <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Oral Surgeon and Implant Specialist, Chula Vista, CA</h3></div>
                        </div>
 
                    </div>
@@ -361,10 +361,10 @@
 
                        <div class="col-md-9" style="border-bottom:5px solid #c8ad56">
 
-                           <div class="col-md-12" style="margin-top:10%"><h3>Meet</h3></div>
+                           <div class="col-md-12" style="margin-top:10%"><h2 class="h3">Meet</h2></div>
 
-                           <div class="col-md-12" style="margin-top:20px"><h3 style="font-weight:bold">Dr. Thomas Acierno</h3></div>
-                          <div class="col-md-12" style="margin-top:10px"><h6>Endodontist, Chula Vista, CA</h6></div>
+                           <div class="col-md-12" style="margin-top:20px"><h2 class="h3" style="font-weight:bold">Dr. Thomas Acierno</h2></div>
+                          <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Endodontist, Chula Vista, CA</h3></div>
                        </div>
 
                    </div>
@@ -403,8 +403,8 @@
 
                            
 
-                           <div class="col-md-12" style="margin-top:18%"><h3 style="font-weight:bold">Eden Samson</h3></div>
-                           <div class="col-md-12" style="margin-top:10px"><h6>Registered Dental Hygienist</h6></div>
+                           <div class="col-md-12" style="margin-top:18%"><h2 class="h3" style="font-weight:bold">Eden Samson</h2></div>
+                           <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Registered Dental Hygienist</h3></div>
 
                        </div>
 
@@ -434,8 +434,8 @@
 
                            
 
-                           <div class="col-md-12" style="margin-top:18%"><h3 style="font-weight:bold">Beatriz Avina</h3></div>
-                           <div class="col-md-12" style="margin-top:10px"><h6>Treatment Coordinator / Front Office</h6></div>
+                           <div class="col-md-12" style="margin-top:18%"><h2 class="h3" style="font-weight:bold">Beatriz Avina</h2></div>
+                           <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Treatment Coordinator / Front Office</h3></div>
 
                        </div>
 
@@ -464,8 +464,8 @@
 
                            
 
-                           <div class="col-md-12" style="margin-top:18%"><h3 style="font-weight:bold">Pamela Collier</h3></div>
-                           <div class="col-md-12" style="margin-top:10px"><h6>Account Manager</h6></div>
+                           <div class="col-md-12" style="margin-top:18%"><h2 class="h3" style="font-weight:bold">Pamela Collier</h2></div>
+                           <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Account Manager</h3></div>
 
                        </div>
  -->
@@ -494,8 +494,8 @@
 
                            
 
-                           <div class="col-md-12" style="margin-top:18%"><h3 style="font-weight:bold">Patricia Banuelos</h3></div>
-                           <div class="col-md-12" style="margin-top:10px"><h6>Manager</h6></div>
+                           <div class="col-md-12" style="margin-top:18%"><h2 class="h3" style="font-weight:bold">Patricia Banuelos</h2></div>
+                           <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Manager</h3></div>
 
                        </div>
 
@@ -525,8 +525,8 @@
 
                            
 
-                           <div class="col-md-12" style="margin-top:18%"><h3 style="font-weight:bold">Sandra Rickel</h3></div>
-                           <div class="col-md-12" style="margin-top:10px"><h6>Dental Assistant / Denture Tech Specialist</h6></div>
+                           <div class="col-md-12" style="margin-top:18%"><h2 class="h3" style="font-weight:bold">Sandra Rickel</h2></div>
+                           <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Dental Assistant / Denture Tech Specialist</h3></div>
 
                        </div>
 
@@ -556,8 +556,8 @@
 
                            
 
-                           <div class="col-md-12" style="margin-top:18%"><h3 style="font-weight:bold">Elia Muchacha</h3></div>
-                           <div class="col-md-12" style="margin-top:10px"><h6>Treatment Coordinator</h6></div>
+                           <div class="col-md-12" style="margin-top:18%"><h2 class="h3" style="font-weight:bold">Elia Muchacha</h2></div>
+                           <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Treatment Coordinator</h3></div>
 
                        </div>
 
@@ -589,8 +589,8 @@ Outside the office, Ellie is all about adventure and joy. She loves spending tim
 
                            
 
-                           <div class="col-md-12" style="margin-top:18%"><h3 style="font-weight:bold">Bella</h3></div>
-                           <div class="col-md-12" style="margin-top:10px"><h6>Office Dog</h6></div>
+                           <div class="col-md-12" style="margin-top:18%"><h2 class="h3" style="font-weight:bold">Bella</h2></div>
+                           <div class="col-md-12" style="margin-top:10px"><h3 class="h6">Office Dog</h3></div>
 
                        </div>
 
@@ -620,19 +620,19 @@ Outside the office, Ellie is all about adventure and joy. She loves spending tim
 
                        <div class="col-md-5" style="text-align:center;padding-left:0;padding-right:0">
                            <img src="images/home/tooth.png" alt="Tooth illustration: where art meets dentistry" style="padding:5px;">
-                           <h5 style="color:#c8ad56;margin-top:20px;font-weight:bold">Where Art meets Dentistry</h5>
+                           <h3 class="h5" style="color:#c8ad56;margin-top:20px;font-weight:bold">Where Art meets Dentistry</h3>
                            <hr style="width:30%;border:3px solid #000">
                        </div>
                        
                        <div class="col-md-7" style="text-align:center;padding-left:0;padding-right:0">
                            <img src="images/home/smiling.png" alt="Smiling patient" style="padding:8px;">
-                           <h5 style="color:#c8ad56;margin-top:20px;font-weight:bold">Where Passion and Smiles Work Together</h5>
+                           <h3 class="h5" style="color:#c8ad56;margin-top:20px;font-weight:bold">Where Passion and Smiles Work Together</h3>
                            <hr style="width:30%;border:3px solid #000">
                        </div>
                        
                        <div class="col-md-12" style="text-align:center;padding-left:0;padding-right:0">
                            <img src="images/about/family-back.jpg" alt="Family smiling together">
-                           <h5 style="color:#c8ad56 ;margin-top:20px;font-weight:bold">We treat you like family</h5>
+                           <h3 class="h5" style="color:#c8ad56 ;margin-top:20px;font-weight:bold">We treat you like family</h3>
                            <hr style="width:30%;border:3px solid #000">
                        </div>
 
